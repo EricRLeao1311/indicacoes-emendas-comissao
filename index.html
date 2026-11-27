@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Indicações de Emendas de Comissão 2025 — Central das Emendas</title>
+<meta name="description" content="Relatório interativo das indicações de emendas de comissão da Câmara e do Senado em 2025.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap">
+<style>
+  /* Relatório em rolagem no estilo QEdu, com a paleta azul da Central das Emendas */
+  :root {
+    --navy: #0b3c6b; --navy-2: #0d5c99; --blue: #1f7fd0; --sky: #6fb3ea; --ice: #e8f2fb; --ice-2: #f4f8fc;
+    --ink: #142235; --muted: #5c6b7d; --line: #dfe7f0; --card: #ffffff; --page: #f2f6fa;
+    --ok: #1f9d6b; --warn: #e0a019;
+    --font: "Nunito", "Segoe UI", system-ui, -apple-system, sans-serif;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--page); color: var(--ink); font-family: var(--font); }
+  body { font-size: 15px; line-height: 1.45; }
+  button, input, select { font: inherit; }
+  .wrap { max-width: 1160px; margin: 0 auto; padding-left: max(18px, env(safe-area-inset-left, 0px)); padding-right: max(18px, env(safe-area-inset-right, 0px)); }
+
+  /* topo */
+  .hero { background: radial-gradient(1200px 400px at 85% -10%, #1f7fd0 0%, transparent 60%), linear-gradient(160deg, #0b3c6b 0%, #0d5c99 100%); color: #fff; padding-block: 28px 70px; }
+  .eyebrow { font-weight: 700; font-size: 13px; letter-spacing: .04em; color: #bfe0fb; text-transform: uppercase; }
+  .hero h1 { font-weight: 900; font-size: clamp(30px, 5vw, 50px); line-height: 1.05; margin: 8px 0 18px; text-wrap: balance; max-width: 16ch; }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 28px; align-items: start; }
+  @media (max-width: 860px) { .hero-grid { grid-template-columns: 1fr; } }
+
+  .pills { display: flex; flex-wrap: wrap; gap: 10px; }
+  .seg { display: inline-flex; background: rgba(255, 255, 255, .14); border-radius: 999px; padding: 4px; }
+  .seg button { border: 0; background: transparent; color: #fff; font-weight: 700; padding: 8px 16px; border-radius: 999px; cursor: pointer; }
+  .seg button[aria-pressed="true"] { background: #fff; color: var(--navy); }
+  .pill { position: relative; }
+  .pill select { appearance: none; border: 0; border-radius: 999px; background: #fff; color: var(--navy); font-weight: 700; padding: 10px 38px 10px 16px; cursor: pointer; max-width: 260px; box-shadow: 0 2px 8px rgba(0, 0, 0, .12); }
+  .pill::after { content: ""; position: absolute; right: 16px; top: 50%; width: 8px; height: 8px; border-right: 2.5px solid var(--blue); border-bottom: 2.5px solid var(--blue); transform: translateY(-70%) rotate(45deg); pointer-events: none; }
+  .seg button:focus-visible, .pill select:focus-visible, .chip:focus-visible, .btn:focus-visible { outline: 3px solid #ffd166; outline-offset: 2px; }
+  .active-filters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; min-height: 30px; }
+  .chip { border: 0; background: rgba(255, 255, 255, .18); color: #fff; border-radius: 999px; padding: 5px 12px; font-weight: 700; font-size: 13px; cursor: pointer; }
+  .chip::after { content: " ×"; opacity: .8; }
+
+  .summary { background: var(--card); color: var(--ink); border-radius: 22px; padding: 22px; box-shadow: 0 12px 30px rgba(7, 33, 61, .25); display: grid; grid-template-columns: auto 1fr; gap: 18px; align-items: center; }
+  .summary .label { color: var(--muted); font-weight: 700; font-size: 13px; }
+  .big { font-weight: 900; font-size: clamp(30px, 4vw, 42px); color: var(--navy); line-height: 1; font-variant-numeric: tabular-nums; }
+  .mini-stats { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; border-top: 1px solid var(--line); padding-top: 14px; }
+  .mini-stats div { text-align: center; }
+  .mini-stats b { display: block; font-size: 22px; font-weight: 900; color: var(--navy-2); font-variant-numeric: tabular-nums; }
+  .mini-stats span { font-size: 12px; color: var(--muted); font-weight: 700; }
+  .donut text { font-family: var(--font); }
+
+  /* seções */
+  main { margin-top: -44px; display: flex; flex-direction: column; gap: 22px; padding-bottom: 50px; }
+  .card { background: var(--card); border-radius: 22px; padding: 24px; box-shadow: 0 4px 18px rgba(16, 42, 74, .07); min-width: 0; }
+  .sec-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+  .num { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--ice); color: var(--navy-2); font-weight: 900; flex: none; }
+  .sec-head h2 { margin: 0; font-size: 24px; font-weight: 900; color: var(--navy); text-wrap: balance; }
+  .sec-head p { margin: 0; color: var(--muted); font-weight: 600; flex-basis: 100%; padding-left: 46px; }
+  .two { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 26px; }
+  @media (max-width: 860px) { .two { grid-template-columns: 1fr; } .sec-head p { padding-left: 0; } }
+  .sub { font-weight: 800; color: var(--navy); margin: 0 0 10px; font-size: 16px; }
+  .hint { color: var(--muted); font-size: 13px; font-weight: 600; }
+
+  .map { position: relative; width: 100%; }
+  .map svg { display: block; width: 100%; height: auto; }
+  .map path { stroke: #fff; stroke-width: 1; cursor: pointer; transition: opacity .15s; }
+  .map path:hover { opacity: .82; }
+  .map path.sel { stroke: #ffb703; stroke-width: 3; }
+  .map text { font-size: 10px; font-weight: 800; pointer-events: none; }
+  .legend { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); font-weight: 700; margin-top: 6px; }
+  .legend i { flex: 1; max-width: 220px; height: 10px; border-radius: 6px; background: linear-gradient(90deg, #dcebf8, #6fb3ea, #0d5c99, #0b3c6b); }
+
+  .bars { display: flex; flex-direction: column; gap: 7px; }
+  .bar { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; align-items: center; cursor: pointer; border-radius: 10px; padding: 4px 6px; border: 0; background: none; text-align: left; color: inherit; width: 100%; }
+  .bar:hover { background: var(--ice-2); }
+  .bar[aria-pressed="true"] { background: var(--ice); }
+  .bar .nm { font-weight: 700; font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .bar .vl { font-weight: 800; color: var(--navy-2); font-size: 14px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .bar .tr { grid-column: 1 / -1; height: 9px; background: var(--ice); border-radius: 6px; overflow: hidden; }
+  .bar .tr i { display: block; height: 100%; border-radius: 6px; background: linear-gradient(90deg, var(--sky), var(--navy-2)); }
+  .bar.person { grid-template-columns: 36px minmax(0, 1fr) auto; }
+  .bar.person .tr { grid-column: 2 / -1; }
+  .av { width: 36px; height: 36px; border-radius: 50%; object-fit: cover; background: var(--ice); grid-row: span 2; display: grid; place-items: center; font-weight: 900; color: var(--navy-2); font-size: 13px; overflow: hidden; }
+  .av img { width: 100%; height: 100%; object-fit: cover; }
+  .tag { display: inline-block; font-size: 11px; font-weight: 800; color: var(--navy-2); background: var(--ice); border-radius: 999px; padding: 1px 8px; margin-left: 6px; vertical-align: 1px; }
+
+  .tabs { display: inline-flex; background: var(--ice); border-radius: 999px; padding: 4px; margin-bottom: 12px; }
+  .tabs button { border: 0; background: transparent; color: var(--navy-2); font-weight: 800; padding: 7px 16px; border-radius: 999px; cursor: pointer; }
+  .tabs button[aria-pressed="true"] { background: var(--navy-2); color: #fff; }
+
+  .profile { background: linear-gradient(160deg, var(--ice-2), var(--ice)); border-radius: 18px; padding: 18px; display: flex; flex-direction: column; gap: 12px; min-height: 100%; }
+  .profile-top { display: flex; gap: 14px; align-items: center; }
+  .profile .av { width: 72px; height: 72px; font-size: 22px; border: 3px solid #fff; box-shadow: 0 3px 10px rgba(0, 0, 0, .1); }
+  .profile h3 { margin: 0; font-size: 21px; font-weight: 900; color: var(--navy); }
+  .profile .meta { color: var(--muted); font-weight: 700; font-size: 13px; }
+  .kv { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .kv div { background: #fff; border-radius: 14px; padding: 10px 12px; }
+  .kv b { display: block; font-size: 20px; font-weight: 900; color: var(--navy-2); font-variant-numeric: tabular-nums; }
+  .kv span { font-size: 12px; color: var(--muted); font-weight: 700; }
+  .empty-profile { display: grid; place-items: center; text-align: center; color: var(--muted); font-weight: 700; min-height: 220px; }
+  .empty-profile .ico { font-size: 40px; color: var(--sky); }
+
+  .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(140px, 42%), 1fr)); gap: 12px; }
+  @media (min-width: 700px) { .tiles { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); } }
+  .tile { border: 2px solid var(--line); background: #fff; border-radius: 18px; padding: 14px; text-align: left; cursor: pointer; display: flex; flex-direction: column; gap: 6px; color: inherit; }
+  .tile:hover { border-color: var(--sky); }
+  .tile[aria-pressed="true"] { border-color: var(--navy-2); background: var(--ice-2); }
+  .tile .casa { font-size: 11px; font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
+  .tile .nm { font-weight: 800; color: var(--navy); line-height: 1.2; }
+  .tile .vl { font-weight: 900; font-size: 22px; color: var(--navy-2); font-variant-numeric: tabular-nums; }
+  .tile .tr { height: 7px; background: var(--ice); border-radius: 6px; overflow: hidden; }
+  .tile .tr i { display: block; height: 100%; background: var(--navy-2); }
+
+  .stack { display: flex; height: 38px; border-radius: 12px; overflow: hidden; margin: 6px 0 8px; }
+  .stack span { display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 12px; min-width: 0; overflow: hidden; white-space: nowrap; }
+  .keys { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; font-weight: 700; color: var(--muted); }
+  .keys span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; background: var(--c); vertical-align: -1px; }
+
+  .funnel { display: flex; flex-direction: column; gap: 14px; }
+  .step { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 14px; align-items: center; }
+  @media (max-width: 560px) { .step { grid-template-columns: 1fr; gap: 4px; } }
+  .step .lb { font-weight: 800; color: var(--navy); }
+  .step .lb small { display: block; color: var(--muted); font-weight: 700; font-size: 12px; }
+  .step .track { height: 46px; background: var(--ice); border-radius: 14px; overflow: hidden; position: relative; }
+  .step .track i { position: absolute; inset: 0 auto 0 0; border-radius: 14px; }
+  .step .track b { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: #fff; font-weight: 900; font-size: 17px; white-space: nowrap; text-shadow: 0 1px 2px rgba(0, 0, 0, .2); font-variant-numeric: tabular-nums; }
+  .step .track b.out { color: var(--navy); text-shadow: none; }
+  .exec-table { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 18px; }
+  .exec-table th { text-align: left; font-size: 12px; color: var(--muted); font-weight: 800; padding: 6px 8px; border-bottom: 2px solid var(--line); }
+  .exec-table td { padding: 7px 8px; border-bottom: 1px solid var(--line); }
+  .exec-table .r { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .meter { display: inline-block; width: 80px; height: 8px; background: var(--ice); border-radius: 5px; overflow: hidden; vertical-align: middle; margin-right: 6px; }
+  .meter i { display: block; height: 100%; background: var(--ok); }
+  .tablewrap { overflow-x: auto; }
+
+  .search { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+  .search input { flex: 1; min-width: 220px; border: 2px solid var(--line); border-radius: 999px; padding: 12px 18px; font-weight: 700; color: var(--navy); }
+  .search input:focus { outline: none; border-color: var(--blue); }
+  .btn { border: 0; background: var(--navy-2); color: #fff; font-weight: 800; border-radius: 999px; padding: 11px 18px; cursor: pointer; }
+  .btn.ghost { background: var(--ice); color: var(--navy-2); }
+  .mun-card { margin-top: 16px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 18px; }
+  @media (max-width: 760px) { .mun-card { grid-template-columns: 1fr; } }
+  .list { display: flex; flex-direction: column; gap: 8px; }
+  .item { border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; }
+  .item .who { font-weight: 800; color: var(--navy); }
+  .item .what { color: var(--muted); font-size: 13px; font-weight: 600; grid-column: 1; }
+  .item .val { font-weight: 900; color: var(--navy-2); text-align: right; grid-row: 1; grid-column: 2; font-variant-numeric: tabular-nums; }
+  .st { grid-column: 2; justify-self: end; font-size: 11px; font-weight: 800; border-radius: 999px; padding: 1px 8px; }
+  .st.pago { background: #dcf3ea; color: #13734d; }
+  .st.emp { background: #fdf1d6; color: #8a5d00; }
+  .st.nao { background: #eef1f5; color: var(--muted); }
+
+  .tip { position: absolute; pointer-events: none; background: #fff; border-radius: 12px; padding: 8px 12px; box-shadow: 0 6px 20px rgba(0, 0, 0, .18); font-size: 13px; font-weight: 700; white-space: nowrap; z-index: 5; }
+  .tip b { color: var(--navy-2); }
+  footer { color: var(--muted); font-size: 13px; font-weight: 600; padding-block: 10px 40px; }
+  footer a { color: var(--navy-2); }
+  .loading { padding: 40px; text-align: center; color: var(--muted); font-weight: 700; }
+  @media (prefers-reduced-motion: no-preference) { .bar .tr i, .step .track i, .tile .tr i { transition: width .45s ease; } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Central das Emendas · Emendas de comissão 2025</div>
+    <div class="hero-grid">
+      <div>
+        <h1>Para onde vão as indicações?</h1>
+        <div class="pills" id="filtros">
+          <div class="seg" role="group" aria-label="Casa">
+            <button type="button" data-casa="" aria-pressed="true">Todas</button>
+            <button type="button" data-casa="Câmara" aria-pressed="false">Câmara</button>
+            <button type="button" data-casa="Senado" aria-pressed="false">Senado</button>
+          </div>
+          <label class="pill"><select id="f-uf" aria-label="Estado de destino"><option value="">Brasil</option></select></label>
+          <label class="pill"><select id="f-com" aria-label="Comissão"><option value="">Todas as comissões</option></select></label>
+          <label class="pill"><select id="f-partido" aria-label="Partido"><option value="">Todos os partidos</option></select></label>
+        </div>
+        <div class="active-filters" id="ativos"></div>
+      </div>
+      <div class="summary" aria-live="polite">
+        <svg class="donut" id="donut" width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="Parcela já empenhada"></svg>
+        <div>
+          <div class="label">Valor indicado</div>
+          <div class="big" id="s-total">—</div>
+          <div class="label" style="margin-top:6px">empenhado: <span id="s-emp">—</span> · pago: <span id="s-pago">—</span></div>
+        </div>
+        <div class="mini-stats">
+          <div><b id="s-ind">—</b><span>indicações</span></div>
+          <div><b id="s-parl">—</b><span>parlamentares</span></div>
+          <div><b id="s-mun">—</b><span>municípios</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="card" id="onde">
+    <div class="sec-head"><span class="num">1</span><h2>Onde o dinheiro chega</h2><p>Clique num estado para filtrar o relatório.</p></div>
+    <div class="two">
+      <div>
+        <div class="map" id="mapa"><div class="loading">Carregando mapa…</div></div>
+        <div class="legend"><span>menos</span><i></i><span>mais</span></div>
+      </div>
+      <div>
+        <p class="sub">Municípios que mais receberam</p>
+        <div class="bars" id="top-mun"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" id="quem">
+    <div class="sec-head"><span class="num">2</span><h2>Quem indica</h2><p>Clique num nome para ver o perfil.</p></div>
+    <div class="two">
+      <div>
+        <div class="tabs" role="group" aria-label="Agrupar por">
+          <button type="button" data-quem="parl" aria-pressed="true">Parlamentares</button>
+          <button type="button" data-quem="partido" aria-pressed="false">Partidos</button>
+        </div>
+        <div class="bars" id="top-quem"></div>
+      </div>
+      <div id="perfil"></div>
+    </div>
+  </section>
+
+  <section class="card" id="paraque">
+    <div class="sec-head"><span class="num">3</span><h2>Para quê</h2><p>Cada comissão tem seu tema. Clique para filtrar.</p></div>
+    <div class="tiles" id="tiles"></div>
+    <div class="two" style="margin-top:22px">
+      <div>
+        <p class="sub">Quem recebe</p>
+        <div class="stack" id="stack-mod"></div>
+        <div class="keys" id="keys-mod"></div>
+      </div>
+      <div>
+        <p class="sub">Custeio ou obra/equipamento?</p>
+        <div class="stack" id="stack-gnd"></div>
+        <div class="keys" id="keys-gnd"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" id="papel">
+    <div class="sec-head"><span class="num">4</span><h2>Saiu do papel?</h2><p>Quanto do indicado já virou empenho e pagamento para o mesmo favorecido.</p></div>
+    <div class="funnel" id="funil"></div>
+    <div class="tablewrap">
+      <table class="exec-table">
+        <thead><tr><th>Comissão</th><th>Ação</th><th class="r">Indicado</th><th class="r">Empenhado</th><th class="r">Pago</th></tr></thead>
+        <tbody id="exec"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card" id="municipio">
+    <div class="sec-head"><span class="num">5</span><h2>Busque um município</h2><p>Veja quem indicou e se o recurso já chegou.</p></div>
+    <form class="search" id="busca">
+      <input id="q-mun" list="lista-mun" placeholder="Digite o nome do município…" autocomplete="off" aria-label="Município">
+      <datalist id="lista-mun"></datalist>
+      <button class="btn" type="submit">Ver</button>
+    </form>
+    <div id="mun-res"></div>
+  </section>
+
+  <footer>
+    Fonte: planilhas de indicações de emendas de comissão de 2025 (Câmara dos Deputados e Senado Federal); execução nos documentos de emendas do Portal da Transparência (base de 23/11/2026); partido e foto pelas APIs de dados abertos da Câmara e do Senado. Indicações canceladas ficam fora dos totais (<span id="n-canc">—</span>).
+  </footer>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>
+(async () => {
+  const L = d3.formatLocale({ decimal: ',', thousands: '.', grouping: [3], currency: ['R$ ', ''] });
+  const fInt = L.format(',d');
+  const fPct = (v) => isFinite(v) ? L.format('.0%')(v) : '—';
+  const fBRL = L.format('$,.0f');
+  const money = (v) => {
+    const a = Math.abs(v);
+    if (a >= 1e9) return 'R$ ' + L.format(',.2f')(v / 1e9) + ' bi';
+    if (a >= 1e6) return 'R$ ' + L.format(',.1f')(v / 1e6) + ' mi';
+    if (a >= 1e3) return 'R$ ' + L.format(',.0f')(v / 1e3) + ' mil';
+    return 'R$ ' + L.format(',.0f')(v);
+  };
+  const $ = (s) => document.querySelector(s);
+  const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+  const PEQ = new Set(['de', 'da', 'do', 'das', 'dos', 'e', 'd']);
+  const tCase = (s) => s.toLowerCase().split(' ').map((w, i) => (i && PEQ.has(w)) ? w : w.replace(/(^|-)(\S)/g, (x, a, c) => a + c.toUpperCase())).join(' ');
+  const initials = (n) => n.split(' ').filter((w) => w.length > 2).slice(0, 2).map((w) => w[0]).join('').toUpperCase();
+  const avatar = (p, cls = 'av') => {
+    const d = el('div', cls);
+    if (p && p.foto && /^https:\/\//.test(p.foto)) {
+      const img = new Image(); img.alt = ''; img.loading = 'lazy'; img.referrerPolicy = 'no-referrer'; img.src = p.foto;
+      img.onerror = () => { d.replaceChildren(); d.textContent = initials(p.nome); };
+      d.append(img);
+    } else d.textContent = p ? initials(p.nome) : '?';
+    return d;
+  };
+
+  const [rowsAll, parlRows, emRows, geo] = await Promise.all([
+    d3.csv('data/indicacoes.csv', (r) => ({ ...r, valor: +r.valor, emp: +r.emp, pago: +r.pago, cancelada: r.cancelada === '1' })),
+    d3.csv('data/parlamentares.csv'), d3.csv('data/emendas.csv'), d3.json('data/br_uf.json')
+  ]);
+  const P = new Map(parlRows.map((p) => [p.pid, p]));
+  const rows = rowsAll.filter((r) => !r.cancelada);
+  rows.forEach((r) => { const p = P.get(r.pid); r.partido = p ? p.partido : ''; r.uf_parl = p ? p.uf_parl : ''; });
+  $('#n-canc').textContent = fInt(rowsAll.length - rows.length) + ' indicações';
+
+  const S = { casa: '', uf: '', com: '', partido: '', pid: '', quem: 'parl' };
+  const set = (o) => { Object.assign(S, o); render(); };
+  const filtered = (skip = {}) => rows.filter((r) => (!S.casa || r.casa === S.casa) && (skip.uf || !S.uf || r.uf === S.uf) && (skip.com || !S.com || r.comissao === S.com) && (skip.partido || !S.partido || r.partido === S.partido) && (skip.pid || !S.pid || r.pid === S.pid));
+  const sum = (a, k = 'valor') => d3.sum(a, (r) => r[k]);
+
+  // opções dos filtros
+  const UFN = { AC: 'Acre', AL: 'Alagoas', AM: 'Amazonas', AP: 'Amapá', BA: 'Bahia', CE: 'Ceará', DF: 'Distrito Federal', ES: 'Espírito Santo', GO: 'Goiás', MA: 'Maranhão', MG: 'Minas Gerais', MS: 'Mato Grosso do Sul', MT: 'Mato Grosso', PA: 'Pará', PB: 'Paraíba', PE: 'Pernambuco', PI: 'Piauí', PR: 'Paraná', RJ: 'Rio de Janeiro', RN: 'Rio Grande do Norte', RO: 'Rondônia', RR: 'Roraima', RS: 'Rio Grande do Sul', SC: 'Santa Catarina', SE: 'Sergipe', SP: 'São Paulo', TO: 'Tocantins' };
+  Object.keys(UFN).sort((a, b) => UFN[a].localeCompare(UFN[b], 'pt-BR')).forEach((u) => $('#f-uf').append(new Option(UFN[u], u)));
+  const comissoes = [...d3.rollup(rows, (v) => ({ casa: v[0].casa, valor: sum(v) }), (r) => r.comissao)].sort((a, b) => b[1].valor - a[1].valor);
+  comissoes.forEach(([c, o]) => $('#f-com').append(new Option(c + ' (' + o.casa + ')', c)));
+  [...new Set(rows.map((r) => r.partido).filter(Boolean))].sort().forEach((p) => $('#f-partido').append(new Option(p, p)));
+  [...new Set(rows.map((r) => r.municipio + ' – ' + r.uf))].sort((a, b) => a.localeCompare(b, 'pt-BR')).forEach((m) => $('#lista-mun').append(new Option(m)));
+
+  document.querySelectorAll('[data-casa]').forEach((b) => b.addEventListener('click', () => set({ casa: b.dataset.casa, com: '', pid: '' })));
+  $('#f-uf').addEventListener('change', (e) => set({ uf: e.target.value }));
+  $('#f-com').addEventListener('change', (e) => set({ com: e.target.value }));
+  $('#f-partido').addEventListener('change', (e) => set({ partido: e.target.value, pid: '' }));
+  document.querySelectorAll('[data-quem]').forEach((b) => b.addEventListener('click', () => set({ quem: b.dataset.quem })));
+
+  // ---------- topo ----------
+  function drawSummary(f) {
+    const tot = sum(f), emp = sum(f, 'emp');
+    $('#s-total').textContent = money(tot);
+    $('#s-emp').textContent = money(emp); $('#s-pago').textContent = money(sum(f, 'pago'));
+    $('#s-ind').textContent = fInt(f.length);
+    $('#s-parl').textContent = fInt(new Set(f.map((r) => r.pid)).size);
+    $('#s-mun').textContent = fInt(new Set(f.map((r) => r.municipio + r.uf)).size);
+    const k = tot ? Math.min(1, emp / tot) : 0, svg = d3.select('#donut'); svg.selectAll('*').remove();
+    const arc = d3.arc().innerRadius(42).outerRadius(56).cornerRadius(6);
+    const g = svg.append('g').attr('transform', 'translate(60,60)');
+    g.append('path').attr('d', arc({ startAngle: 0, endAngle: 2 * Math.PI })).attr('fill', '#e8f2fb');
+    g.append('path').attr('d', arc({ startAngle: 0, endAngle: 2 * Math.PI * k })).attr('fill', '#1f7fd0');
+    g.append('text').attr('text-anchor', 'middle').attr('dy', 2).attr('font-size', 22).attr('font-weight', 900).attr('fill', '#0b3c6b').text(fPct(k));
+    g.append('text').attr('text-anchor', 'middle').attr('dy', 20).attr('font-size', 10).attr('font-weight', 700).attr('fill', '#5c6b7d').text('empenhado');
+  }
+  function drawChips() {
+    const box = $('#ativos'); box.replaceChildren();
+    const add = (txt, clear) => { const b = el('button', 'chip', txt); b.type = 'button'; b.title = 'Remover filtro'; b.onclick = () => set(clear); box.append(b); };
+    if (S.uf) add(UFN[S.uf], { uf: '' });
+    if (S.com) add(S.com, { com: '' });
+    if (S.partido) add(S.partido, { partido: '' });
+    if (S.pid) add(P.get(S.pid).nome, { pid: '' });
+    document.querySelectorAll('[data-casa]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.casa === S.casa)));
+    $('#f-uf').value = S.uf; $('#f-com').value = S.com; $('#f-partido').value = S.partido;
+  }
+
+  // ---------- 1. mapa ----------
+  const mapBox = $('#mapa'); let mapSvg, mapTip;
+  function drawMap(f) {
+    const byUf = d3.rollup(f.length ? filtered({ uf: true }) : [], (v) => sum(v), (r) => r.uf);
+    const w = Math.max(280, mapBox.clientWidth || 500), h = Math.round(w * 0.95);
+    if (!mapSvg || +mapSvg.attr('data-w') !== w) {
+      mapBox.replaceChildren();
+      mapSvg = d3.select(mapBox).append('svg').attr('viewBox', `0 0 ${w} ${h}`).attr('data-w', w).attr('role', 'img').attr('aria-label', 'Mapa do Brasil com o valor indicado por estado');
+      mapTip = d3.select(mapBox).append('div').attr('class', 'tip').attr('hidden', '');
+      const proj = d3.geoMercator().fitSize([w, h], geo), path = d3.geoPath(proj);
+      mapSvg.append('g').attr('class', 'ufs').selectAll('path').data(geo.features).join('path').attr('d', path)
+        .on('click', (e, d) => set({ uf: S.uf === d.properties.uf ? '' : d.properties.uf }))
+        .on('pointermove', (e, d) => {
+          const v = mapSvg.node().__byUf.get(d.properties.uf) || 0, r = mapBox.getBoundingClientRect();
+          mapTip.attr('hidden', null).html('').append('div').text(UFN[d.properties.uf]);
+          mapTip.append('b').text(money(v));
+          mapTip.style('left', Math.min(e.clientX - r.left + 12, r.width - 150) + 'px').style('top', (e.clientY - r.top + 12) + 'px');
+        })
+        .on('pointerleave', () => mapTip.attr('hidden', ''));
+      mapSvg.append('g').selectAll('text').data(geo.features).join('text').attr('text-anchor', 'middle')
+        .attr('x', (d) => path.centroid(d)[0]).attr('y', (d) => path.centroid(d)[1] + 3).text((d) => d.properties.uf);
+    }
+    mapSvg.node().__byUf = byUf;
+    const max = d3.max(byUf.values()) || 1;
+    const color = d3.scaleSequentialSqrt([0, max], d3.interpolateRgbBasis(['#dcebf8', '#6fb3ea', '#0d5c99', '#0b3c6b']));
+    mapSvg.selectAll('.ufs path').attr('fill', (d) => byUf.get(d.properties.uf) ? color(byUf.get(d.properties.uf)) : '#eef2f6').classed('sel', (d) => d.properties.uf === S.uf);
+    mapSvg.selectAll('text').attr('fill', (d) => (byUf.get(d.properties.uf) || 0) > max * 0.3 ? '#fff' : '#0b3c6b');
+  }
+  function barList(box, items, opts = {}) {
+    box.replaceChildren();
+    if (!items.length) { box.append(el('p', 'hint', 'Nada encontrado com esses filtros.')); return; }
+    const max = d3.max(items, (d) => d.valor) || 1;
+    items.forEach((d) => {
+      const b = el('button', 'bar' + (d.parl ? ' person' : '')); b.type = 'button';
+      if (d.parl) b.append(avatar(d.parl));
+      const nm = el('span', 'nm', d.nome); if (d.tag) nm.append(el('span', 'tag', d.tag));
+      b.append(nm, el('span', 'vl', money(d.valor)));
+      const tr = el('span', 'tr'), i = el('i'); i.style.width = Math.max(1.5, 100 * d.valor / max) + '%'; tr.append(i); b.append(tr);
+      b.setAttribute('aria-pressed', String(!!d.on));
+      if (opts.onClick) b.onclick = () => opts.onClick(d); else b.style.cursor = 'default';
+      box.append(b);
+    });
+  }
+  function drawTopMun(f) {
+    const it = d3.rollups(f, (v) => sum(v), (r) => r.municipio + '|' + r.uf).sort((a, b) => b[1] - a[1]).slice(0, 10)
+      .map(([k, v]) => { const [m, u] = k.split('|'); return { nome: tCase(m), tag: u, valor: v, key: m + ' – ' + u }; });
+    barList($('#top-mun'), it, { onClick: (d) => { $('#q-mun').value = d.key; showMun(d.key); $('#municipio').scrollIntoView({ behavior: 'smooth' }); } });
+  }
+
+  // ---------- 2. quem ----------
+  function drawQuem() {
+    document.querySelectorAll('[data-quem]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.quem === S.quem)));
+    const f = filtered({ pid: true });
+    if (S.quem === 'partido') {
+      const it = d3.rollups(f, (v) => sum(v), (r) => r.partido || 'Sem partido').sort((a, b) => b[1] - a[1]).slice(0, 15)
+        .map(([p, v]) => ({ nome: p, valor: v, on: p === S.partido }));
+      barList($('#top-quem'), it, { onClick: (d) => set({ partido: S.partido === d.nome ? '' : d.nome, pid: '', quem: 'parl' }) });
+    } else {
+      const it = d3.rollups(f, (v) => sum(v), (r) => r.pid).sort((a, b) => b[1] - a[1]).slice(0, 12)
+        .map(([pid, v]) => { const p = P.get(pid); return { nome: p.nome, tag: [p.partido, p.uf_parl].filter(Boolean).join('-'), valor: v, parl: p, pid, on: pid === S.pid }; });
+      barList($('#top-quem'), it, { onClick: (d) => set({ pid: S.pid === d.pid ? '' : d.pid }) });
+    }
+    drawPerfil();
+  }
+  function drawPerfil() {
+    const box = $('#perfil'); box.replaceChildren();
+    const card = el('div', 'profile');
+    if (!S.pid) {
+      card.classList.add('empty-profile');
+      const d = el('div'); d.append(el('div', 'ico', '●'), el('div', null, 'Escolha um parlamentar na lista'));
+      card.append(d); box.append(card); return;
+    }
+    const p = P.get(S.pid), f = filtered().filter((r) => r.pid === S.pid), tot = sum(f);
+    const top = el('div', 'profile-top'); top.append(avatar(p));
+    const t = el('div'); t.append(el('h3', null, p.nome), el('div', 'meta', [p.casa === 'Câmara' ? 'Deputado(a)' : 'Senador(a)', p.partido, p.uf_parl].filter(Boolean).join(' · ')));
+    top.append(t); card.append(top);
+    const fora = p.uf_parl ? sum(f.filter((r) => r.uf !== p.uf_parl)) : NaN;
+    const kv = el('div', 'kv');
+    [[money(tot), 'indicado'], [fInt(f.length), 'indicações'], [fInt(new Set(f.map((r) => r.municipio + r.uf)).size), 'municípios'], [isFinite(fora) ? fPct(tot ? fora / tot : 0) : '—', 'fora do seu estado']]
+      .forEach(([v, l]) => { const d = el('div'); d.append(el('b', null, v), el('span', null, l)); kv.append(d); });
+    card.append(kv);
+    const sub = el('p', 'sub', 'Para onde foi'); sub.style.margin = '4px 0 0'; card.append(sub);
+    const bl = el('div', 'bars'); card.append(bl);
+    barList(bl, d3.rollups(f, (v) => sum(v), (r) => r.municipio + '|' + r.uf).sort((a, b) => b[1] - a[1]).slice(0, 5).map(([k, v]) => ({ nome: tCase(k.split('|')[0]), tag: k.split('|')[1], valor: v })));
+    const x = el('button', 'btn ghost', 'Fechar perfil'); x.type = 'button'; x.onclick = () => set({ pid: '' }); x.style.alignSelf = 'flex-start';
+    card.append(x); box.append(card);
+  }
+
+  // ---------- 3. para quê ----------
+  const MODC = { 'Fundo municipal': '#0b3c6b', 'Prefeitura': '#1f7fd0', 'Aplicação direta': '#6fb3ea', 'Entidade sem fins lucrativos': '#e0a019', 'Fundo estadual': '#5b7fa6', 'Governo estadual': '#9bb7d4', 'Consórcio público': '#b9c6d3', 'Outra': '#ccd5df' };
+  const GNDC = { 'Custeio': '#1f7fd0', 'Investimento': '#0b3c6b', 'Outro': '#ccd5df' };
+  function stack(boxSel, keysSel, f, key, colors) {
+    const tot = sum(f) || 1, parts = d3.rollups(f, (v) => sum(v), (r) => r[key]).sort((a, b) => b[1] - a[1]);
+    const box = $(boxSel), keys = $(keysSel); box.replaceChildren(); keys.replaceChildren();
+    parts.forEach(([k, v]) => {
+      const s = el('span', null, v / tot > 0.09 ? fPct(v / tot) : ''); s.style.width = (100 * v / tot) + '%'; s.style.background = colors[k] || '#ccd5df'; s.title = k + ': ' + money(v);
+      box.append(s);
+      const kk = el('span', null, k + ' · ' + fPct(v / tot)); kk.style.setProperty('--c', colors[k] || '#ccd5df'); keys.append(kk);
+    });
+  }
+  function drawParaQue(f) {
+    const box = $('#tiles'); box.replaceChildren();
+    const base = filtered({ com: true }), tot = sum(base) || 1;
+    d3.rollups(base, (v) => ({ casa: v[0].casa, valor: sum(v) }), (r) => r.comissao).sort((a, b) => b[1].valor - a[1].valor).forEach(([c, o]) => {
+      const t = el('button', 'tile'); t.type = 'button'; t.setAttribute('aria-pressed', String(c === S.com));
+      const tr = el('span', 'tr'), i = el('i'); i.style.width = (100 * o.valor / tot) + '%'; tr.append(i);
+      t.append(el('span', 'casa', o.casa), el('span', 'nm', c), el('span', 'vl', money(o.valor)), tr);
+      t.onclick = () => set({ com: S.com === c ? '' : c });
+      box.append(t);
+    });
+    stack('#stack-mod', '#keys-mod', f, 'mod_nome', MODC);
+    stack('#stack-gnd', '#keys-gnd', f, 'gnd_nome', GNDC);
+  }
+
+  // ---------- 4. saiu do papel ----------
+  function drawPapel(f) {
+    const ind = sum(f), emp = sum(f, 'emp'), pago = sum(f, 'pago');
+    const box = $('#funil'); box.replaceChildren();
+    [['Indicado', '', ind, '#0b3c6b'], ['Empenhado', 'reservado no orçamento', emp, '#1f7fd0'], ['Pago', 'dinheiro na conta', pago, '#1f9d6b']].forEach(([lb, sm, v, c]) => {
+      const st = el('div', 'step'); const l = el('div', 'lb', lb); if (sm) l.append(el('small', null, sm));
+      const tr = el('div', 'track'), i = el('i'), share = ind ? Math.min(1, v / ind) : 0;
+      i.style.width = (100 * share) + '%'; i.style.background = c;
+      const b = el('b', share < 0.35 ? 'out' : '', money(v) + (lb === 'Indicado' ? '' : ' · ' + fPct(share)));
+      if (share < 0.35) b.style.left = `calc(${100 * share}% + 12px)`;
+      tr.append(i, b); st.append(l, tr); box.append(st);
+    });
+    const tb = $('#exec'); tb.replaceChildren();
+    d3.rollups(f, (v) => ({ casa: v[0].casa, ind: sum(v), emp: sum(v, 'emp'), pago: sum(v, 'pago') }), (r) => r.comissao, (r) => r.acao)
+      .flatMap(([c, a]) => a.map(([ac, o]) => ({ c, ac, ...o }))).sort((a, b) => b.ind - a.ind).forEach((o) => {
+        const tr = el('tr'); const em = emRows.find((e) => e.acao === o.ac && e.comissao === o.c);
+        const m = el('td', 'r'); const mt = el('span', 'meter'), mi = el('i'); mi.style.width = (100 * Math.min(1, o.pago / (o.ind || 1))) + '%'; mt.append(mi); m.append(mt, document.createTextNode(money(o.pago)));
+        tr.append(el('td', null, o.c), el('td', null, em ? em.acao_nome : o.ac), el('td', 'r', money(o.ind)), el('td', 'r', money(o.emp)), m);
+        tb.append(tr);
+      });
+  }
+
+  // ---------- 5. município ----------
+  function showMun(key) {
+    const box = $('#mun-res'); box.replaceChildren();
+    const [m, u] = key.split(' – ').map((s) => (s || '').trim().toUpperCase());
+    const f = rows.filter((r) => r.municipio === m && r.uf === u && (!S.casa || r.casa === S.casa));
+    if (!f.length) { box.append(el('p', 'hint', 'Nenhuma indicação para esse município. Escolha um nome da lista.')); return; }
+    const tot = sum(f), wrap = el('div', 'mun-card');
+    const left = el('div', 'profile');
+    const h = el('h3', null, tCase(m) + ' – ' + u); left.append(h);
+    const kv = el('div', 'kv');
+    [[money(tot), 'indicado'], [fInt(f.length), 'indicações'], [fPct(tot ? sum(f, 'emp') / tot : 0), 'empenhado'], [fPct(tot ? sum(f, 'pago') / tot : 0), 'pago']]
+      .forEach(([v, l]) => { const d = el('div'); d.append(el('b', null, v), el('span', null, l)); kv.append(d); });
+    left.append(kv);
+    const list = el('div', 'list');
+    f.sort((a, b) => b.valor - a.valor).slice(0, 40).forEach((r) => {
+      const p = P.get(r.pid), it = el('div', 'item');
+      it.append(el('div', 'who', p ? p.nome + (p.partido ? ' (' + p.partido + ')' : '') : r.pid), el('div', 'val', fBRL(r.valor)));
+      it.append(el('div', 'what', r.comissao + ' · ' + r.favorecido));
+      const st = r.pago > 0 ? ['pago', 'pago'] : r.emp > 0 ? ['emp', 'empenhado'] : ['nao', 'ainda não'];
+      it.append(el('span', 'st ' + st[0], st[1]));
+      list.append(it);
+    });
+    if (f.length > 40) list.append(el('p', 'hint', '+ ' + fInt(f.length - 40) + ' indicações menores'));
+    wrap.append(left, list); box.append(wrap);
+  }
+  $('#busca').addEventListener('submit', (e) => { e.preventDefault(); showMun($('#q-mun').value); });
+  $('#q-mun').addEventListener('change', (e) => { if (e.target.value.includes(' – ')) showMun(e.target.value); });
+
+  function render() {
+    const f = filtered();
+    drawChips(); drawSummary(f); drawMap(f); drawTopMun(f); drawQuem(); drawParaQue(f); drawPapel(f);
+  }
+  let lastW = innerWidth;
+  addEventListener('resize', () => { if (innerWidth !== lastW) { lastW = innerWidth; mapSvg = null; render(); } });
+  render();
+  const first = d3.rollups(rows, (v) => sum(v), (r) => r.municipio + ' – ' + r.uf).sort((a, b) => b[1] - a[1])[0];
+  if (first) { $('#q-mun').value = first[0]; showMun(first[0]); }
+})();
+</script>
+</body>
+</html>

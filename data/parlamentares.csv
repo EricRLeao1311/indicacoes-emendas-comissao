@@ -1,0 +1,502 @@
+pid,casa,nome,partido,uf_parl,foto
+C1246,Câmara,Júlio Cesar,PSD,PI,https://www.camara.leg.br/internet/deputado/bandep/74317.jpg
+C1270,Câmara,João Carlos Bacelar,PL,BA,https://www.camara.leg.br/internet/deputado/bandep/141458.jpg
+C1271,Câmara,Luiz Couto,PT,PB,https://www.camara.leg.br/internet/deputado/bandep/74041.jpg
+C1277,Câmara,Wellington Roberto,PSD,PB,https://www.camara.leg.br/internet/deputado/bandep/74043.jpg
+C1283,Câmara,Wilson Santiago,REPUBLICANOS,PB,https://www.camara.leg.br/internet/deputado/bandep/74044.jpg
+C1310,Câmara,Benedita da Silva,PT,RJ,https://www.camara.leg.br/internet/deputado/bandep/73701.jpg
+C1331,Câmara,Alice Portugal,PCdoB,BA,https://www.camara.leg.br/internet/deputado/bandep/74057.jpg
+C1339,Câmara,Daniel Almeida,PCdoB,BA,https://www.camara.leg.br/internet/deputado/bandep/74060.jpg
+C1349,Câmara,Aécio Neves,PSDB,MG,https://www.camara.leg.br/internet/deputado/bandep/74646.jpg
+C1403,Câmara,Leonardo Monteiro,PT,MG,https://www.camara.leg.br/internet/deputado/bandep/74156.jpg
+C1405,Câmara,Mário Heringer,PDT,MG,https://www.camara.leg.br/internet/deputado/bandep/74158.jpg
+C1407,Câmara,Odair Cunha,PT,MG,https://www.camara.leg.br/internet/deputado/bandep/74159.jpg
+C1408,Câmara,Patrus Ananias,PT,MG,https://www.camara.leg.br/internet/deputado/bandep/74160.jpg
+C1411,Câmara,Reginaldo Lopes,PT,MG,https://www.camara.leg.br/internet/deputado/bandep/74161.jpg
+C1445,Câmara,Geraldo Resende,UNIÃO,MS,https://www.camara.leg.br/internet/deputado/bandep/74374.jpg
+C1451,Câmara,Vander Loubet,PT,MS,https://www.camara.leg.br/internet/deputado/bandep/74376.jpg
+C1504,Câmara,Julio Lopes,PP,RJ,https://www.camara.leg.br/internet/deputado/bandep/74253.jpg
+C1527,Câmara,Carlos Sampaio,PSD,SP,https://www.camara.leg.br/internet/deputado/bandep/74262.jpg
+C1568,Câmara,Gilberto Nascimento,PODE,SP,https://www.camara.leg.br/internet/deputado/bandep/74270.jpg
+C1619,Câmara,Átila Lins,PSD,AM,https://www.camara.leg.br/internet/deputado/bandep/74090.jpg
+C1622,Câmara,Pauderney Avelino,UNIÃO,AM,https://www.camara.leg.br/internet/deputado/bandep/74095.jpg
+C1690,Câmara,Renildo Calheiros,PCdoB,PE,https://www.camara.leg.br/internet/deputado/bandep/73801.jpg
+C1775,Câmara,Jandira Feghali,PCdoB,RJ,https://www.camara.leg.br/internet/deputado/bandep/74848.jpg
+C1867,Câmara,Luiz Carlos Hauly,PODE,PR,https://www.camara.leg.br/internet/deputado/bandep/73778.jpg
+C1960,Câmara,Rubens Otoni,PT,GO,https://www.camara.leg.br/internet/deputado/bandep/74371.jpg
+C1968,Câmara,Giacobo,PSD,PR,https://www.camara.leg.br/internet/deputado/bandep/74383.jpg
+C1983,Câmara,Maria do Rosário,PT,RS,https://www.camara.leg.br/internet/deputado/bandep/74398.jpg
+C1986,Câmara,Paulo Pimenta,PT,RS,https://www.camara.leg.br/internet/deputado/bandep/74400.jpg
+C1997,Câmara,Vicentinho,PT,SP,https://www.camara.leg.br/internet/deputado/bandep/74283.jpg
+C2083,Câmara,André Figueiredo,PDT,CE,https://www.camara.leg.br/internet/deputado/bandep/133439.jpg
+C2098,Câmara,Afonso Hamm,PP,RS,https://www.camara.leg.br/internet/deputado/bandep/136811.jpg
+C2170,Câmara,Dagoberto Nogueira,PP,MS,https://www.camara.leg.br/internet/deputado/bandep/141411.jpg
+C2356,Câmara,Arnaldo Jardim,CIDADANIA,SP,https://www.camara.leg.br/internet/deputado/bandep/141391.jpg
+C2388,Câmara,Cleber Verde,MDB,MA,https://www.camara.leg.br/internet/deputado/bandep/141408.jpg
+C2392,Câmara,Fernando Coelho Filho,UNIÃO,PE,https://www.camara.leg.br/internet/deputado/bandep/141431.jpg
+C2397,Câmara,Hugo Leal,PSD,RJ,https://www.camara.leg.br/internet/deputado/bandep/141450.jpg
+C2407,Câmara,Luiz Carlos Busato,UNIÃO,RS,https://www.camara.leg.br/internet/deputado/bandep/141485.jpg
+C2441,Câmara,José Airton Félix Cirilo,PT,CE,https://www.camara.leg.br/internet/deputado/bandep/141464.jpg
+C2442,Câmara,José Guimarães,PT,CE,https://www.camara.leg.br/internet/deputado/bandep/141470.jpg
+C2446,Câmara,João Maia,PP,RN,https://www.camara.leg.br/internet/deputado/bandep/141459.jpg
+C2456,Câmara,Eduardo da Fonte,PP,PE,https://www.camara.leg.br/internet/deputado/bandep/141421.jpg
+C2468,Câmara,Lídice da Mata,PSB,BA,https://www.camara.leg.br/internet/deputado/bandep/139285.jpg
+C2482,Câmara,Luiz Fernando Faria,UNIÃO,MG,https://www.camara.leg.br/internet/deputado/bandep/141487.jpg
+C2487,Câmara,Paulo Abi-Ackel,PSDB,MG,https://www.camara.leg.br/internet/deputado/bandep/141516.jpg
+C2488,Câmara,Rodrigo de Castro,UNIÃO,MG,https://www.camara.leg.br/internet/deputado/bandep/141531.jpg
+C2517,Câmara,Vinicius Carvalho,PL,SP,https://www.camara.leg.br/internet/deputado/bandep/141555.jpg
+C2520,Câmara,Carlos Zarattini,PT,SP,https://www.camara.leg.br/internet/deputado/bandep/141398.jpg
+C2528,Câmara,Jilmar Tatto,PT,SP,https://www.camara.leg.br/internet/deputado/bandep/141456.jpg
+C2532,Câmara,Paulinho da Força,SOLIDARIEDADE,SP,https://www.camara.leg.br/internet/deputado/bandep/141518.jpg
+C2553,Câmara,Rodrigo Rollemberg,PSB,DF,https://www.camara.leg.br/internet/deputado/bandep/141533.jpg
+C2601,Câmara,Márcio Marinho,REPUBLICANOS,BA,https://www.camara.leg.br/internet/deputado/bandep/150418.jpg
+C2676,Câmara,Vinicius Gurgel,PL,AP,https://www.camara.leg.br/internet/deputado/bandep/160591.jpg
+C2686,Câmara,Antônia Lúcia,MDB,AC,https://www.camara.leg.br/internet/deputado/bandep/123756.jpg
+C2700,Câmara,Danilo Forte,PP,CE,https://www.camara.leg.br/internet/deputado/bandep/62881.jpg
+C2701,Câmara,Domingos Neto,PSD,CE,https://www.camara.leg.br/internet/deputado/bandep/143632.jpg
+C2711,Câmara,Aguinaldo Ribeiro,PP,PB,https://www.camara.leg.br/internet/deputado/bandep/160527.jpg
+C2712,Câmara,Hugo Motta,REPUBLICANOS,PB,https://www.camara.leg.br/internet/deputado/bandep/160674.jpg
+C2714,Câmara,Romero Rodrigues,PODE,PB,https://www.camara.leg.br/internet/deputado/bandep/160629.jpg
+C2715,Câmara,Ruy Carneiro,PODE,PB,https://www.camara.leg.br/internet/deputado/bandep/160635.jpg
+C2718,Câmara,Augusto Coutinho,REPUBLICANOS,PE,https://www.camara.leg.br/internet/deputado/bandep/160665.jpg
+C2726,Câmara,Arthur Lira,PP,AL,https://www.camara.leg.br/internet/deputado/bandep/160541.jpg
+C2737,Câmara,Antonio Brito,PSD,BA,https://www.camara.leg.br/internet/deputado/bandep/160553.jpg
+C2739,Câmara,Arthur Oliveira Maia,UNIÃO,BA,https://www.camara.leg.br/internet/deputado/bandep/160600.jpg
+C2742,Câmara,Félix Mendonça Júnior,PDT,BA,https://www.camara.leg.br/internet/deputado/bandep/160666.jpg
+C2750,Câmara,Valmir Assunção,PT,BA,https://www.camara.leg.br/internet/deputado/bandep/160610.jpg
+C2751,Câmara,Waldenor Pereira,PT,BA,https://www.camara.leg.br/internet/deputado/bandep/160569.jpg
+C2754,Câmara,Diego Andrade,PSD,MG,https://www.camara.leg.br/internet/deputado/bandep/160588.jpg
+C2755,Câmara,Dimas Fabiano,PP,MG,https://www.camara.leg.br/internet/deputado/bandep/160599.jpg
+C2756,Câmara,Domingos Sávio,PL,MG,https://www.camara.leg.br/internet/deputado/bandep/160758.jpg
+C2759,Câmara,Eros Biondini,PL,MG,https://www.camara.leg.br/internet/deputado/bandep/160640.jpg
+C2762,Câmara,Luis Tibé,AVANTE,MG,https://www.camara.leg.br/internet/deputado/bandep/160510.jpg
+C2764,Câmara,Padre João,PT,MG,https://www.camara.leg.br/internet/deputado/bandep/160556.jpg
+C2768,Câmara,Weliton Prado,PSD,MG,https://www.camara.leg.br/internet/deputado/bandep/160518.jpg
+C2769,Câmara,Zé Silva,UNIÃO,MG,https://www.camara.leg.br/internet/deputado/bandep/160632.jpg
+C2774,Câmara,Paulo Folletto,PSB,ES,https://www.camara.leg.br/internet/deputado/bandep/160517.jpg
+C2778,Câmara,Aureo Ribeiro,SOLIDARIEDADE,RJ,https://www.camara.leg.br/internet/deputado/bandep/160512.jpg
+C2787,Câmara,Pedro Paulo,PSD,RJ,https://www.camara.leg.br/internet/deputado/bandep/122158.jpg
+C2802,Câmara,Jonas Donizette,PSB,SP,https://www.camara.leg.br/internet/deputado/bandep/160548.jpg
+C2826,Câmara,Erika Kokay,PT,DF,https://www.camara.leg.br/internet/deputado/bandep/160575.jpg
+C2833,Câmara,Flávia Morais,MDB,GO,https://www.camara.leg.br/internet/deputado/bandep/160598.jpg
+C2849,Câmara,Zeca Dirceu,PT,PR,https://www.camara.leg.br/internet/deputado/bandep/160592.jpg
+C2855,Câmara,Pedro Uczai,PT,SC,https://www.camara.leg.br/internet/deputado/bandep/160604.jpg
+C2858,Câmara,Alceu Moreira,MDB,RS,https://www.camara.leg.br/internet/deputado/bandep/160559.jpg
+C2861,Câmara,Danrlei de Deus Hinterholz,PSD,RS,https://www.camara.leg.br/internet/deputado/bandep/160552.jpg
+C2862,Câmara,Bohn Gass,PT,RS,https://www.camara.leg.br/internet/deputado/bandep/160538.jpg
+C2867,Câmara,Marcon,PT,RS,https://www.camara.leg.br/internet/deputado/bandep/160535.jpg
+C2871,Câmara,Afonso Florence,PT,BA,https://www.camara.leg.br/internet/deputado/bandep/160508.jpg
+C2874,Câmara,Luiz Nishimori,PSD,PR,https://www.camara.leg.br/internet/deputado/bandep/162332.jpg
+C2922,Câmara,Ronaldo Nogueira,REPUBLICANOS,RS,https://www.camara.leg.br/internet/deputado/bandep/163321.jpg
+C2924,Câmara,Stefano Aguiar,PSD,MG,https://www.camara.leg.br/internet/deputado/bandep/92776.jpg
+C2935,Câmara,Magda Mofatto,PL,GO,https://www.camara.leg.br/internet/deputado/bandep/166402.jpg
+C2973,Câmara,Paulão,PT,AL,https://www.camara.leg.br/internet/deputado/bandep/171617.jpg
+C3020,Câmara,Afonso Motta,PDT,RS,https://www.camara.leg.br/internet/deputado/bandep/178835.jpg
+C3037,Câmara,Alex Manente,CIDADANIA,SP,https://www.camara.leg.br/internet/deputado/bandep/178972.jpg
+C3041,Câmara,Aliel Machado,PV,PR,https://www.camara.leg.br/internet/deputado/bandep/178927.jpg
+C3042,Câmara,Altineu Côrtes,PL,RJ,https://www.camara.leg.br/internet/deputado/bandep/178937.jpg
+C3043,Câmara,Aluisio Mendes,REPUBLICANOS,MA,https://www.camara.leg.br/internet/deputado/bandep/178881.jpg
+C3045,Câmara,André Abdon,PP,AP,https://www.camara.leg.br/internet/deputado/bandep/178831.jpg
+C3051,Câmara,Bacelar,PV,BA,https://www.camara.leg.br/internet/deputado/bandep/69871.jpg
+C3052,Câmara,Baleia Rossi,MDB,SP,https://www.camara.leg.br/internet/deputado/bandep/178975.jpg
+C3068,Câmara,Carlos Henrique Gaguim,UNIÃO,TO,https://www.camara.leg.br/internet/deputado/bandep/178993.jpg
+C3070,Câmara,Célio Silveira,MDB,GO,https://www.camara.leg.br/internet/deputado/bandep/178876.jpg
+C3077,Câmara,Covatti Filho,PP,RS,https://www.camara.leg.br/internet/deputado/bandep/178963.jpg
+C3084,Câmara,Diego Garcia,UNIÃO,PR,https://www.camara.leg.br/internet/deputado/bandep/178929.jpg
+C3091,Câmara,Elmar Nascimento,UNIÃO,BA,https://www.camara.leg.br/internet/deputado/bandep/178854.jpg
+C3093,Câmara,Evair Vieira de Melo,REPUBLICANOS,ES,https://www.camara.leg.br/internet/deputado/bandep/178871.jpg
+C3134,Câmara,Fausto Pinato,UNIÃO,SP,https://www.camara.leg.br/internet/deputado/bandep/66828.jpg
+C3135,Câmara,Arlindo Chinaglia,PT,SP,https://www.camara.leg.br/internet/deputado/bandep/73433.jpg
+C3160,Câmara,Celso Russomanno,REPUBLICANOS,SP,https://www.camara.leg.br/internet/deputado/bandep/73441.jpg
+C3166,Câmara,Claudio Cajado,PP,BA,https://www.camara.leg.br/internet/deputado/bandep/74537.jpg
+C3176,Câmara,Dilceu Sperafico,PP,PR,https://www.camara.leg.br/internet/deputado/bandep/73768.jpg
+C3187,Câmara,Felipe Carreras,PSB,PE,https://www.camara.leg.br/internet/deputado/bandep/72442.jpg
+C3188,Câmara,Elcione Barbalho,MDB,PA,https://www.camara.leg.br/internet/deputado/bandep/74075.jpg
+C3235,Câmara,Geovania de Sá,REPUBLICANOS,SC,https://www.camara.leg.br/internet/deputado/bandep/178966.jpg
+C3239,Câmara,João Leão,PP,BA,https://www.camara.leg.br/internet/deputado/bandep/74550.jpg
+C3260,Câmara,José Priante,MDB,PA,https://www.camara.leg.br/internet/deputado/bandep/74079.jpg
+C3262,Câmara,José Rocha,UNIÃO,BA,https://www.camara.leg.br/internet/deputado/bandep/74554.jpg
+C3268,Câmara,Laura Carneiro,PSD,RJ,https://www.camara.leg.br/internet/deputado/bandep/74856.jpg
+C3270,Câmara,Leônidas Cristino,PDT,CE,https://www.camara.leg.br/internet/deputado/bandep/74299.jpg
+C3273,Câmara,Lindbergh Farias,PT,RJ,https://www.camara.leg.br/internet/deputado/bandep/74858.jpg
+C3298,Câmara,Heitor Schuch,PSD,RS,https://www.camara.leg.br/internet/deputado/bandep/178964.jpg
+C3299,Câmara,Mendonça Filho,PL,PE,https://www.camara.leg.br/internet/deputado/bandep/74428.jpg
+C3312,Câmara,Helder Salomão,PT,ES,https://www.camara.leg.br/internet/deputado/bandep/178873.jpg
+C3328,Câmara,Raimundo Santos,PSD,PA,https://www.camara.leg.br/internet/deputado/bandep/74084.jpg
+C3332,Câmara,Ricardo Barros,PP,PR,https://www.camara.leg.br/internet/deputado/bandep/73788.jpg
+C3393,Câmara,Hildo Rocha,MDB,MA,https://www.camara.leg.br/internet/deputado/bandep/178884.jpg
+C3496,Câmara,Silas Câmara,REPUBLICANOS,AM,https://www.camara.leg.br/internet/deputado/bandep/74356.jpg
+C3520,Câmara,Eunício Oliveira,MDB,CE,https://www.camara.leg.br/internet/deputado/bandep/74454.jpg
+C3530,Câmara,Damião Feliciano,UNIÃO,PB,https://www.camara.leg.br/internet/deputado/bandep/74467.jpg
+C3568,Câmara,Paulo Magalhães,PSD,BA,https://www.camara.leg.br/internet/deputado/bandep/74574.jpg
+C3666,Câmara,Pompeo de Mattos,PDT,RS,https://www.camara.leg.br/internet/deputado/bandep/73486.jpg
+C3691,Câmara,João Daniel,PT,SE,https://www.camara.leg.br/internet/deputado/bandep/178970.jpg
+C3692,Câmara,Joaquim Passarinho,PL,PA,https://www.camara.leg.br/internet/deputado/bandep/178910.jpg
+C3694,Câmara,Jorge Solla,PT,BA,https://www.camara.leg.br/internet/deputado/bandep/178857.jpg
+C3699,Câmara,Juscelino Filho,PSDB,MA,https://www.camara.leg.br/internet/deputado/bandep/178886.jpg
+C3705,Câmara,Luciano Ducci,PSB,PR,https://www.camara.leg.br/internet/deputado/bandep/178931.jpg
+C3706,Câmara,Lucio Mosquini,PL,RO,https://www.camara.leg.br/internet/deputado/bandep/178954.jpg
+C3710,Câmara,Luizianne Lins,REDE,CE,https://www.camara.leg.br/internet/deputado/bandep/178866.jpg
+C3713,Câmara,Marcelo Álvaro Antônio,PL,MG,https://www.camara.leg.br/internet/deputado/bandep/179000.jpg
+C3717,Câmara,Marcio Alvino,PL,SP,https://www.camara.leg.br/internet/deputado/bandep/178983.jpg
+C3718,Câmara,Márcio Biolchi,MDB,RS,https://www.camara.leg.br/internet/deputado/bandep/179001.jpg
+C3724,Câmara,Marcos Soares,PSDB,RJ,https://www.camara.leg.br/internet/deputado/bandep/178943.jpg
+C3727,Câmara,Mário Negromonte Jr.,PSB,BA,https://www.camara.leg.br/internet/deputado/bandep/178858.jpg
+C3728,Câmara,Marx Beltrão,UNIÃO,AL,https://www.camara.leg.br/internet/deputado/bandep/178843.jpg
+C3731,Câmara,Misael Varella,PSD,MG,https://www.camara.leg.br/internet/deputado/bandep/178895.jpg
+C3733,Câmara,Moses Rodrigues,UNIÃO,CE,https://www.camara.leg.br/internet/deputado/bandep/178997.jpg
+C3734,Câmara,Newton Cardoso Jr,MDB,MG,https://www.camara.leg.br/internet/deputado/bandep/178896.jpg
+C3735,Câmara,Nilto Tatto,PT,SP,https://www.camara.leg.br/internet/deputado/bandep/178986.jpg
+C3737,Câmara,Orlando Silva,PCdoB,SP,https://www.camara.leg.br/internet/deputado/bandep/178987.jpg
+C3738,Câmara,Paulo Azi,UNIÃO,BA,https://www.camara.leg.br/internet/deputado/bandep/178860.jpg
+C3746,Câmara,Renata Abreu,PODE,SP,https://www.camara.leg.br/internet/deputado/bandep/178989.jpg
+C3758,Câmara,Rubens Pereira Júnior,PT,MA,https://www.camara.leg.br/internet/deputado/bandep/178887.jpg
+C3766,Câmara,Liderança do Partido Liberal,PL,,
+C3771,Câmara,Toninho Wandscheer,PP,PR,https://www.camara.leg.br/internet/deputado/bandep/178934.jpg
+C3775,Câmara,Vicentinho Júnior,PSDB,TO,https://www.camara.leg.br/internet/deputado/bandep/137070.jpg
+C3777,Câmara,Vitor Lippi,PSD,SP,https://www.camara.leg.br/internet/deputado/bandep/178992.jpg
+C3809,Câmara,Sergio Souza,MDB,PR,https://www.camara.leg.br/internet/deputado/bandep/178933.jpg
+C3813,Câmara,Fernando Monteiro,PSD,PE,https://www.camara.leg.br/internet/deputado/bandep/92699.jpg
+C3822,Câmara,Merlong Solano,PT,PI,https://www.camara.leg.br/internet/deputado/bandep/188097.jpg
+C3827,Câmara,Flávio Nogueira,PT,PI,https://www.camara.leg.br/internet/deputado/bandep/191923.jpg
+C3893,Câmara,Márcio Jerry,PCdoB,MA,https://www.camara.leg.br/internet/deputado/bandep/81055.jpg
+C3897,Câmara,Acácio Favacho,MDB,AP,https://www.camara.leg.br/internet/deputado/bandep/204379.jpg
+C3898,Câmara,Adolfo Viana,PSDB,BA,https://www.camara.leg.br/internet/deputado/bandep/204560.jpg
+C3900,Câmara,Adriano do Baldy,PP,GO,https://www.camara.leg.br/internet/deputado/bandep/121948.jpg
+C3901,Câmara,Airton Faleiro,PT,PA,https://www.camara.leg.br/internet/deputado/bandep/204495.jpg
+C3902,Câmara,AJ Albuquerque,PP,CE,https://www.camara.leg.br/internet/deputado/bandep/204549.jpg
+C3905,Câmara,Alencar Santana,PT,SP,https://www.camara.leg.br/internet/deputado/bandep/204501.jpg
+C3906,Câmara,Alex Santana,REPUBLICANOS,BA,https://www.camara.leg.br/internet/deputado/bandep/204571.jpg
+C3910,Câmara,Aline Gurgel,UNIÃO,AP,https://www.camara.leg.br/internet/deputado/bandep/204353.jpg
+C3912,Câmara,Amaro Neto,PP,ES,https://www.camara.leg.br/internet/deputado/bandep/204356.jpg
+C3913,Câmara,André Ferreira,PL,PE,https://www.camara.leg.br/internet/deputado/bandep/204423.jpg
+C3917,Câmara,Benes Leocádio,UNIÃO,RN,https://www.camara.leg.br/internet/deputado/bandep/109429.jpg
+C3918,Câmara,Beto Pereira,REPUBLICANOS,MS,https://www.camara.leg.br/internet/deputado/bandep/204358.jpg
+C3931,Câmara,Carlos Veras,PT,PE,https://www.camara.leg.br/internet/deputado/bandep/204426.jpg
+C3936,Câmara,Célio Studart,PSD,CE,https://www.camara.leg.br/internet/deputado/bandep/204488.jpg
+C3938,Câmara,Cezinha de Madureira,PL,SP,https://www.camara.leg.br/internet/deputado/bandep/204504.jpg
+C3939,Câmara,Charles Fernandes,PSD,BA,https://www.camara.leg.br/internet/deputado/bandep/205476.jpg
+C3944,Câmara,Coronel Armando,PP,SC,https://www.camara.leg.br/internet/deputado/bandep/204376.jpg
+C3948,Câmara,Da Vitoria,PP,ES,https://www.camara.leg.br/internet/deputado/bandep/204355.jpg
+C3951,Câmara,Daniel Trzeciak,PSDB,RS,https://www.camara.leg.br/internet/deputado/bandep/204409.jpg
+C3952,Câmara,Daniela do Waguinho,REPUBLICANOS,RJ,https://www.camara.leg.br/internet/deputado/bandep/204459.jpg
+C3955,Câmara,David Soares,PODE,SP,https://www.camara.leg.br/internet/deputado/bandep/204511.jpg
+C3957,Câmara,Delegado Marcelo Freitas,UNIÃO,MG,https://www.camara.leg.br/internet/deputado/bandep/204512.jpg
+C3961,Câmara,Dr. Jaziel,PL,CE,https://www.camara.leg.br/internet/deputado/bandep/204481.jpg
+C3963,Câmara,Liderança do Progressistas,PP,,
+C3964,Câmara,Dr. Luiz Ovando,PP,MS,https://www.camara.leg.br/internet/deputado/bandep/204351.jpg
+C3965,Câmara,Dr. Zacharias Calil,MDB,GO,https://www.camara.leg.br/internet/deputado/bandep/204412.jpg
+C3975,Câmara,Emanuel Pinheiro Neto,PSD,MT,https://www.camara.leg.br/internet/deputado/bandep/198783.jpg
+C3976,Câmara,Emidinho Madeira,PL,MG,https://www.camara.leg.br/internet/deputado/bandep/161550.jpg
+C3978,Câmara,Euclydes Pettersen,REPUBLICANOS,MG,https://www.camara.leg.br/internet/deputado/bandep/204482.jpg
+C3980,Câmara,Fabio Schiochet,UNIÃO,SC,https://www.camara.leg.br/internet/deputado/bandep/204368.jpg
+C3982,Câmara,Felipe Francischini,PODE,PR,https://www.camara.leg.br/internet/deputado/bandep/204398.jpg
+C3985,Câmara,Fernando Rodolfo,PRD,PE,https://www.camara.leg.br/internet/deputado/bandep/204427.jpg
+C3991,Câmara,Fred Costa,PRD,MG,https://www.camara.leg.br/internet/deputado/bandep/204494.jpg
+C3997,Câmara,Gervásio Maia,PCdoB,PB,https://www.camara.leg.br/internet/deputado/bandep/204394.jpg
+C3999,Câmara,Gilberto Abramo,REPUBLICANOS,MG,https://www.camara.leg.br/internet/deputado/bandep/204491.jpg
+C4010,Câmara,Glaustin da Fokus,PODE,GO,https://www.camara.leg.br/internet/deputado/bandep/204419.jpg
+C4014,Câmara,Gutemberg Reis,MDB,RJ,https://www.camara.leg.br/internet/deputado/bandep/204456.jpg
+C4016,Câmara,Hercílio Coelho Diniz,MDB,MG,https://www.camara.leg.br/internet/deputado/bandep/204539.jpg
+C4018,Câmara,Isnaldo Bulhões Jr.,MDB,AL,https://www.camara.leg.br/internet/deputado/bandep/204436.jpg
+C4023,Câmara,José Nelto,UNIÃO,GO,https://www.camara.leg.br/internet/deputado/bandep/204391.jpg
+C4024,Câmara,Josimar Maranhãozinho,PL,MA,https://www.camara.leg.br/internet/deputado/bandep/204563.jpg
+C4026,Câmara,Juninho do Pneu,PSDB,RJ,https://www.camara.leg.br/internet/deputado/bandep/204457.jpg
+C4027,Câmara,Júnior Ferrari,PSD,PA,https://www.camara.leg.br/internet/deputado/bandep/204497.jpg
+C4028,Câmara,Júnior Mano,PSB,CE,https://www.camara.leg.br/internet/deputado/bandep/204550.jpg
+C4029,Câmara,Lafayette de Andrada,PL,MG,https://www.camara.leg.br/internet/deputado/bandep/98057.jpg
+C4031,Câmara,Leur Lomanto Júnior,UNIÃO,BA,https://www.camara.leg.br/internet/deputado/bandep/92102.jpg
+C4033,Câmara,Lucas Redecker,PSD,RS,https://www.camara.leg.br/internet/deputado/bandep/204404.jpg
+C4034,Câmara,Luisa Canziani,UNIÃO,PR,https://www.camara.leg.br/internet/deputado/bandep/204410.jpg
+C4035,Câmara,Luiz Carlos Motta,PL,SP,https://www.camara.leg.br/internet/deputado/bandep/204485.jpg
+C4042,Câmara,Marcos Aurélio Sampaio,MDB,PI,https://www.camara.leg.br/internet/deputado/bandep/204431.jpg
+C4046,Câmara,Mauro Benevides Filho,UNIÃO,CE,https://www.camara.leg.br/internet/deputado/bandep/204486.jpg
+C4049,Câmara,Olival Marques,PODE,PA,https://www.camara.leg.br/internet/deputado/bandep/204498.jpg
+C4050,Câmara,Ossesio Silva,REPUBLICANOS,PE,https://www.camara.leg.br/internet/deputado/bandep/204422.jpg
+C4051,Câmara,Otoni de Paula,PSD,RJ,https://www.camara.leg.br/internet/deputado/bandep/204441.jpg
+C4052,Câmara,Pastor Gil,PL,MA,https://www.camara.leg.br/internet/deputado/bandep/204570.jpg
+C4056,Câmara,Pedro Lupion,REPUBLICANOS,PR,https://www.camara.leg.br/internet/deputado/bandep/204395.jpg
+C4057,Câmara,Pinheirinho,PP,MG,https://www.camara.leg.br/internet/deputado/bandep/204524.jpg
+C4064,Câmara,Rogério Correia,PT,MG,https://www.camara.leg.br/internet/deputado/bandep/204480.jpg
+C4068,Câmara,Sidney Leite,PSD,AM,https://www.camara.leg.br/internet/deputado/bandep/204557.jpg
+C4071,Câmara,Tiago Dimas,PODE,TO,https://www.camara.leg.br/internet/deputado/bandep/143084.jpg
+C4074,Câmara,Vermelho,PL,PR,https://www.camara.leg.br/internet/deputado/bandep/204396.jpg
+C4077,Câmara,Zé Vitor,PL,MG,https://www.camara.leg.br/internet/deputado/bandep/204517.jpg
+C4100,Câmara,Greyce Elias,PL,MG,https://www.camara.leg.br/internet/deputado/bandep/198197.jpg
+C4101,Câmara,Gustinho Ribeiro,PP,SE,https://www.camara.leg.br/internet/deputado/bandep/204408.jpg
+C4110,Câmara,Julio Cesar Ribeiro,REPUBLICANOS,DF,https://www.camara.leg.br/internet/deputado/bandep/204372.jpg
+C4111,Câmara,Junior Lourenço,MDB,MA,https://www.camara.leg.br/internet/deputado/bandep/204574.jpg
+C4114,Câmara,Luiz Antonio Corrêa,PP,RJ,https://www.camara.leg.br/internet/deputado/bandep/204448.jpg
+C4120,Câmara,Marreca Filho,PODE,MA,https://www.camara.leg.br/internet/deputado/bandep/204566.jpg
+C4123,Câmara,Otto Alencar Filho,PSD,BA,https://www.camara.leg.br/internet/deputado/bandep/204573.jpg
+C4125,Câmara,Liderança do União Brasil,UNIÃO,,
+C4128,Câmara,Raimundo Costa,PSD,BA,https://www.camara.leg.br/internet/deputado/bandep/204567.jpg
+C4132,Câmara,Tabata Amaral,PSB,SP,https://www.camara.leg.br/internet/deputado/bandep/204534.jpg
+C4148,Câmara,Igor Timo,UNIÃO,MG,https://www.camara.leg.br/internet/deputado/bandep/204508.jpg
+C4152,Câmara,Jorge Braz,REPUBLICANOS,RJ,https://www.camara.leg.br/internet/deputado/bandep/205550.jpg
+C4154,Câmara,Juarez Costa,REPUBLICANOS,MT,https://www.camara.leg.br/internet/deputado/bandep/204474.jpg
+C4161,Câmara,Marcos Pereira,REPUBLICANOS,SP,https://www.camara.leg.br/internet/deputado/bandep/204506.jpg
+C4163,Câmara,Natália Bonavides,PT,RN,https://www.camara.leg.br/internet/deputado/bandep/204453.jpg
+C4167,Câmara,Paulo Guedes,PT,MG,https://www.camara.leg.br/internet/deputado/bandep/204492.jpg
+C4168,Câmara,Pedro Westphalen,PP,RS,https://www.camara.leg.br/internet/deputado/bandep/204406.jpg
+C4173,Câmara,Silvia Cristina,PP,RO,https://www.camara.leg.br/internet/deputado/bandep/204360.jpg
+C4175,Câmara,Túlio Gadêlha,PSD,PE,https://www.camara.leg.br/internet/deputado/bandep/157130.jpg
+C4190,Câmara,Joseildo Ramos,PT,BA,https://www.camara.leg.br/internet/deputado/bandep/209189.jpg
+C4192,Câmara,Reinhold Stephanes,PL,PR,https://www.camara.leg.br/internet/deputado/bandep/205865.jpg
+C4202,Câmara,Carla Dickson,PL,RN,https://www.camara.leg.br/internet/deputado/bandep/213762.jpg
+C4212,Câmara,Josivaldo JP,UNIÃO,MA,https://www.camara.leg.br/internet/deputado/bandep/215043.jpg
+C4229,Câmara,Ely Santos,REPUBLICANOS,SP,https://www.camara.leg.br/internet/deputado/bandep/218086.jpg
+C4258,Câmara,Alfredinho,PT,SP,https://www.camara.leg.br/internet/deputado/bandep/221148.jpg
+C4291,Câmara,Adail Filho,MDB,AM,https://www.camara.leg.br/internet/deputado/bandep/220714.jpg
+C4293,Câmara,Albuquerque,REPUBLICANOS,RR,https://www.camara.leg.br/internet/deputado/bandep/220538.jpg
+C4294,Câmara,Alexandre Guimarães,MDB,TO,https://www.camara.leg.br/internet/deputado/bandep/220542.jpg
+C4295,Câmara,Alexandre Lindenmeyer,PT,RS,https://www.camara.leg.br/internet/deputado/bandep/220554.jpg
+C4298,Câmara,Amanda Gentil,PP,MA,https://www.camara.leg.br/internet/deputado/bandep/220707.jpg
+C4299,Câmara,Amom Mandel,REPUBLICANOS,AM,https://www.camara.leg.br/internet/deputado/bandep/220715.jpg
+C4300,Câmara,Ana Paula Leão,PP,MG,https://www.camara.leg.br/internet/deputado/bandep/107970.jpg
+C4301,Câmara,Ana Paula Lima,PT,SC,https://www.camara.leg.br/internet/deputado/bandep/220556.jpg
+C4302,Câmara,Ana Pimentel,PT,MG,https://www.camara.leg.br/internet/deputado/bandep/220632.jpg
+C4304,Câmara,Andreia Siqueira,PSB,PA,https://www.camara.leg.br/internet/deputado/bandep/220676.jpg
+C4305,Câmara,Antonio Andrade,PSDB,TO,https://www.camara.leg.br/internet/deputado/bandep/220544.jpg
+C4306,Câmara,Antonio Carlos Rodrigues,PODE,SP,https://www.camara.leg.br/internet/deputado/bandep/220638.jpg
+C4307,Câmara,Antônio Doido,MDB,PA,https://www.camara.leg.br/internet/deputado/bandep/220675.jpg
+C4308,Câmara,Any Ortiz,PP,RS,https://www.camara.leg.br/internet/deputado/bandep/220549.jpg
+C4309,Câmara,Átila Lira,PP,PI,https://www.camara.leg.br/internet/deputado/bandep/123086.jpg
+C4311,Câmara,Bandeira de Mello,PV,RJ,https://www.camara.leg.br/internet/deputado/bandep/220605.jpg
+C4312,Câmara,Bebeto,PP,RJ,https://www.camara.leg.br/internet/deputado/bandep/220612.jpg
+C4314,Câmara,Beto Richa,PSDB,PR,https://www.camara.leg.br/internet/deputado/bandep/220683.jpg
+C4315,Câmara,Bruno Farias,REPUBLICANOS,MG,https://www.camara.leg.br/internet/deputado/bandep/210989.jpg
+C4316,Câmara,Bruno Ganem,PODE,SP,https://www.camara.leg.br/internet/deputado/bandep/220635.jpg
+C4317,Câmara,Cabo Gilberto Silva,PL,PB,https://www.camara.leg.br/internet/deputado/bandep/220574.jpg
+C4318,Câmara,Camila Jara,PT,MS,https://www.camara.leg.br/internet/deputado/bandep/220548.jpg
+C4320,Câmara,Carol Dartora,PT,PR,https://www.camara.leg.br/internet/deputado/bandep/220704.jpg
+C4321,Câmara,Castro Neto,MDB,PI,https://www.camara.leg.br/internet/deputado/bandep/220699.jpg
+C4323,Câmara,Clarissa Tércio,PP,PE,https://www.camara.leg.br/internet/deputado/bandep/220665.jpg
+C4324,Câmara,Clodoaldo Magalhães,PV,PE,https://www.camara.leg.br/internet/deputado/bandep/88256.jpg
+C4325,Câmara,Cobalchini,MDB,SC,https://www.camara.leg.br/internet/deputado/bandep/98148.jpg
+C4326,Câmara,Coronel Assis,PL,MT,https://www.camara.leg.br/internet/deputado/bandep/220594.jpg
+C4330,Câmara,Coronel Ulysses,UNIÃO,AC,https://www.camara.leg.br/internet/deputado/bandep/220590.jpg
+C4331,Câmara,Cristiane Lopes,PODE,RO,https://www.camara.leg.br/internet/deputado/bandep/220608.jpg
+C4332,Câmara,Daiana Santos,PCdoB,RS,https://www.camara.leg.br/internet/deputado/bandep/220555.jpg
+C4333,Câmara,Dal Barreto,UNIÃO,BA,https://www.camara.leg.br/internet/deputado/bandep/220692.jpg
+C4334,Câmara,Dandara,PT,MG,https://www.camara.leg.br/internet/deputado/bandep/220629.jpg
+C4335,Câmara,Dani Cunha,PL,RJ,https://www.camara.leg.br/internet/deputado/bandep/220603.jpg
+C4336,Câmara,Daniel Agrobom,PSD,GO,https://www.camara.leg.br/internet/deputado/bandep/220571.jpg
+C4337,Câmara,Daniel Barbosa,PP,AL,https://www.camara.leg.br/internet/deputado/bandep/220582.jpg
+C4340,Câmara,Dayany Bittencourt,UNIÃO,CE,https://www.camara.leg.br/internet/deputado/bandep/220659.jpg
+C4341,Câmara,Defensor Stélio Dener,UNIÃO,RR,https://www.camara.leg.br/internet/deputado/bandep/220539.jpg
+C4342,Câmara,Delegada Adriana Accorsi,PT,GO,https://www.camara.leg.br/internet/deputado/bandep/220565.jpg
+C4343,Câmara,Delegada Ione,PL,MG,https://www.camara.leg.br/internet/deputado/bandep/220625.jpg
+C4344,Câmara,Delegada Katarina,PSD,SE,https://www.camara.leg.br/internet/deputado/bandep/220561.jpg
+C4346,Câmara,Delegado da Cunha,UNIÃO,SP,https://www.camara.leg.br/internet/deputado/bandep/220649.jpg
+C4347,Câmara,Delegado Fabio Costa,PP,AL,https://www.camara.leg.br/internet/deputado/bandep/220583.jpg
+C4348,Câmara,Delegado Matheus Laiola,UNIÃO,PR,https://www.camara.leg.br/internet/deputado/bandep/220701.jpg
+C4353,Câmara,Denise Pessôa,PT,RS,https://www.camara.leg.br/internet/deputado/bandep/220553.jpg
+C4354,Câmara,Detinha,PL,MA,https://www.camara.leg.br/internet/deputado/bandep/220689.jpg
+C4355,Câmara,Diego Coronel,REPUBLICANOS,BA,https://www.camara.leg.br/internet/deputado/bandep/220691.jpg
+C4356,Câmara,Dilvanda Faro,PT,PA,https://www.camara.leg.br/internet/deputado/bandep/220671.jpg
+C4357,Câmara,Dimas Gadelha,PT,RJ,https://www.camara.leg.br/internet/deputado/bandep/220602.jpg
+C4358,Câmara,Dorinaldo Malafaia,PDT,AP,https://www.camara.leg.br/internet/deputado/bandep/220573.jpg
+C4361,Câmara,Dr. Francisco,PT,PI,https://www.camara.leg.br/internet/deputado/bandep/220688.jpg
+C4362,Câmara,Dr. Victor Linhalis,PSB,ES,https://www.camara.leg.br/internet/deputado/bandep/220528.jpg
+C4364,Câmara,Duarte Jr.,AVANTE,MA,https://www.camara.leg.br/internet/deputado/bandep/220686.jpg
+C4366,Câmara,Duda Salabert,PSOL,MG,https://www.camara.leg.br/internet/deputado/bandep/220623.jpg
+C4367,Câmara,Eriberto Medeiros,PSB,PE,https://www.camara.leg.br/internet/deputado/bandep/220663.jpg
+C4369,Câmara,Fábio Macedo,PODE,MA,https://www.camara.leg.br/internet/deputado/bandep/220681.jpg
+C4370,Câmara,Fábio Teruel,MDB,SP,https://www.camara.leg.br/internet/deputado/bandep/220653.jpg
+C4371,Câmara,Fausto Santos Jr.,UNIÃO,AM,https://www.camara.leg.br/internet/deputado/bandep/220712.jpg
+C4372,Câmara,Felipe Becari,PODE,SP,https://www.camara.leg.br/internet/deputado/bandep/220646.jpg
+C4373,Câmara,Fernanda Pessoa,PSD,CE,https://www.camara.leg.br/internet/deputado/bandep/220656.jpg
+C4374,Câmara,Fernando Mineiro,PT,RN,https://www.camara.leg.br/internet/deputado/bandep/204445.jpg
+C4375,Câmara,Filipe Martins,PL,TO,https://www.camara.leg.br/internet/deputado/bandep/220545.jpg
+C4376,Câmara,Florentino Neto,PT,PI,https://www.camara.leg.br/internet/deputado/bandep/220700.jpg
+C4377,Câmara,Franciane Bayer,REPUBLICANOS,RS,https://www.camara.leg.br/internet/deputado/bandep/220551.jpg
+C4378,Câmara,Fred Linhares,REPUBLICANOS,DF,https://www.camara.leg.br/internet/deputado/bandep/220534.jpg
+C4379,Câmara,Gabriel Nunes,PSD,BA,https://www.camara.leg.br/internet/deputado/bandep/220708.jpg
+C4381,Câmara,Geraldo Mendes,UNIÃO,PR,https://www.camara.leg.br/internet/deputado/bandep/220702.jpg
+C4383,Câmara,Gilson Daniel,PODE,ES,https://www.camara.leg.br/internet/deputado/bandep/220529.jpg
+C4387,Câmara,Guilherme Uchoa,PSD,PE,https://www.camara.leg.br/internet/deputado/bandep/220664.jpg
+C4389,Câmara,Helena Lima,PSD,RR,https://www.camara.leg.br/internet/deputado/bandep/220537.jpg
+C4390,Câmara,Henderson Pinto,UNIÃO,PA,https://www.camara.leg.br/internet/deputado/bandep/220672.jpg
+C4391,Câmara,Icaro de Valmir,REPUBLICANOS,SE,https://www.camara.leg.br/internet/deputado/bandep/220563.jpg
+C4392,Câmara,Ismael,PL,SC,https://www.camara.leg.br/internet/deputado/bandep/98615.jpg
+C4393,Câmara,Dr. Ismael Alexandrino,PSD,GO,https://www.camara.leg.br/internet/deputado/bandep/220570.jpg
+C4395,Câmara,Ivoneide Caetano,PT,BA,https://www.camara.leg.br/internet/deputado/bandep/220696.jpg
+C4396,Câmara,Iza Arruda,MDB,PE,https://www.camara.leg.br/internet/deputado/bandep/220670.jpg
+C4397,Câmara,Jack Rocha,PT,ES,https://www.camara.leg.br/internet/deputado/bandep/220527.jpg
+C4398,Câmara,Jadyel Alencar,REPUBLICANOS,PI,https://www.camara.leg.br/internet/deputado/bandep/220697.jpg
+C4399,Câmara,Jeferson Rodrigues,PSDB,GO,https://www.camara.leg.br/internet/deputado/bandep/220567.jpg
+C4400,Câmara,Josenildo,PDT,AP,https://www.camara.leg.br/internet/deputado/bandep/220578.jpg
+C4402,Câmara,Juliana Cardoso,PT,SP,https://www.camara.leg.br/internet/deputado/bandep/220640.jpg
+C4403,Câmara,Julio Arcoverde,PP,PI,https://www.camara.leg.br/internet/deputado/bandep/66385.jpg
+C4404,Câmara,Keniston Braga,MDB,PA,https://www.camara.leg.br/internet/deputado/bandep/220677.jpg
+C4405,Câmara,Kiko Celeguim,PT,SP,https://www.camara.leg.br/internet/deputado/bandep/162067.jpg
+C4407,Câmara,Lêda Borges,REPUBLICANOS,GO,https://www.camara.leg.br/internet/deputado/bandep/220566.jpg
+C4408,Câmara,Leo Prates,REPUBLICANOS,BA,https://www.camara.leg.br/internet/deputado/bandep/80815.jpg
+C4409,Câmara,Lucas Ramos,PSB,PE,https://www.camara.leg.br/internet/deputado/bandep/220662.jpg
+C4410,Câmara,Luciano Amaral,PSD,AL,https://www.camara.leg.br/internet/deputado/bandep/220581.jpg
+C4411,Câmara,Luciano Vieira,PSDB,RJ,https://www.camara.leg.br/internet/deputado/bandep/220616.jpg
+C4412,Câmara,Luis Carlos Gomes,REPUBLICANOS,RJ,https://www.camara.leg.br/internet/deputado/bandep/222429.jpg
+C4413,Câmara,Luiz Gastão,PSD,CE,https://www.camara.leg.br/internet/deputado/bandep/220658.jpg
+C4414,Câmara,Lula da Fonte,PP,PE,https://www.camara.leg.br/internet/deputado/bandep/220669.jpg
+C4415,Câmara,Marangoni,PODE,SP,https://www.camara.leg.br/internet/deputado/bandep/220648.jpg
+C4416,Câmara,Marcelo Crivella,REPUBLICANOS,RJ,https://www.camara.leg.br/internet/deputado/bandep/220599.jpg
+C4418,Câmara,Marcelo Queiroz,PSDB,RJ,https://www.camara.leg.br/internet/deputado/bandep/160161.jpg
+C4419,Câmara,Márcio Honaiser,SOLIDARIEDADE,MA,https://www.camara.leg.br/internet/deputado/bandep/220687.jpg
+C4421,Câmara,Marcos Tavares,PDT,RJ,https://www.camara.leg.br/internet/deputado/bandep/220604.jpg
+C4422,Câmara,Maria Arraes,PSB,PE,https://www.camara.leg.br/internet/deputado/bandep/220668.jpg
+C4424,Câmara,Marussa Boldrin,REPUBLICANOS,GO,https://www.camara.leg.br/internet/deputado/bandep/220572.jpg
+C4425,Câmara,Matheus Noronha,PL,CE,https://www.camara.leg.br/internet/deputado/bandep/220661.jpg
+C4426,Câmara,Maurício Carvalho,UNIÃO,RO,https://www.camara.leg.br/internet/deputado/bandep/220609.jpg
+C4427,Câmara,Mauricio do Vôlei,PL,MG,https://www.camara.leg.br/internet/deputado/bandep/220628.jpg
+C4429,Câmara,Mauricio Neves,PP,SP,https://www.camara.leg.br/internet/deputado/bandep/220647.jpg
+C4430,Câmara,Max Lemos,UNIÃO,RJ,https://www.camara.leg.br/internet/deputado/bandep/220607.jpg
+C4431,Câmara,Meire Serafim,UNIÃO,AC,https://www.camara.leg.br/internet/deputado/bandep/220591.jpg
+C4432,Câmara,Mersinho Lucena,PSD,PB,https://www.camara.leg.br/internet/deputado/bandep/220585.jpg
+C4433,Câmara,Messias Donato,UNIÃO,ES,https://www.camara.leg.br/internet/deputado/bandep/220530.jpg
+C4434,Câmara,Miguel Ângelo,PT,MG,https://www.camara.leg.br/internet/deputado/bandep/171786.jpg
+C4435,Câmara,Murillo Gouvea,PSDB,RJ,https://www.camara.leg.br/internet/deputado/bandep/220617.jpg
+C4436,Câmara,Murilo Galdino,REPUBLICANOS,PB,https://www.camara.leg.br/internet/deputado/bandep/220584.jpg
+C4437,Câmara,Nely Aquino,PODE,MG,https://www.camara.leg.br/internet/deputado/bandep/220622.jpg
+C4438,Câmara,Liderança do Avante,AVANTE,,
+C4440,Câmara,Padovani,PP,PR,https://www.camara.leg.br/internet/deputado/bandep/220706.jpg
+C4441,Câmara,Pastor Diniz,UNIÃO,RR,https://www.camara.leg.br/internet/deputado/bandep/180214.jpg
+C4444,Câmara,Paulo Alexandre Barbosa,PSD,SP,https://www.camara.leg.br/internet/deputado/bandep/220650.jpg
+C4445,Câmara,Paulo Litro,UNIÃO,PR,https://www.camara.leg.br/internet/deputado/bandep/220685.jpg
+C4446,Câmara,Pedro Aihara,PP,MG,https://www.camara.leg.br/internet/deputado/bandep/220630.jpg
+C4447,Câmara,Pedro Campos,PSB,PE,https://www.camara.leg.br/internet/deputado/bandep/220667.jpg
+C4449,Câmara,Prof. Reginaldo Veras,PV,DF,https://www.camara.leg.br/internet/deputado/bandep/220533.jpg
+C4452,Câmara,Rafael Brito,MDB,AL,https://www.camara.leg.br/internet/deputado/bandep/220586.jpg
+C4453,Câmara,Rafael Prudente,MDB,DF,https://www.camara.leg.br/internet/deputado/bandep/220532.jpg
+C4454,Câmara,Rafael Simoes,UNIÃO,MG,https://www.camara.leg.br/internet/deputado/bandep/220626.jpg
+C4456,Câmara,Reimont,PT,RJ,https://www.camara.leg.br/internet/deputado/bandep/220606.jpg
+C4457,Câmara,Renilce Nicodemos,MDB,PA,https://www.camara.leg.br/internet/deputado/bandep/153423.jpg
+C4458,Câmara,Ricardo Abrão,PSDB,RJ,https://www.camara.leg.br/internet/deputado/bandep/221329.jpg
+C4459,Câmara,Ricardo Ayres,REPUBLICANOS,TO,https://www.camara.leg.br/internet/deputado/bandep/220543.jpg
+C4460,Câmara,Ricardo Maia,MDB,BA,https://www.camara.leg.br/internet/deputado/bandep/220694.jpg
+C4462,Câmara,Roberta Roma,PL,BA,https://www.camara.leg.br/internet/deputado/bandep/220693.jpg
+C4463,Câmara,Roberto Duarte,REPUBLICANOS,AC,https://www.camara.leg.br/internet/deputado/bandep/220588.jpg
+C4464,Câmara,Roberto Monteiro Pai,PL,RJ,https://www.camara.leg.br/internet/deputado/bandep/220613.jpg
+C4465,Câmara,Robinson Faria,PP,RN,https://www.camara.leg.br/internet/deputado/bandep/220624.jpg
+C4466,Câmara,Rodolfo Nogueira,PL,MS,https://www.camara.leg.br/internet/deputado/bandep/220546.jpg
+C4467,Câmara,Rodrigo Estacho,PSD,PR,https://www.camara.leg.br/internet/deputado/bandep/223128.jpg
+C4468,Câmara,Liderança do Podemos,PODE,,
+C4470,Câmara,Rogéria Santos,REPUBLICANOS,BA,https://www.camara.leg.br/internet/deputado/bandep/220695.jpg
+C4472,Câmara,Rosângela Reis,PL,MG,https://www.camara.leg.br/internet/deputado/bandep/220620.jpg
+C4473,Câmara,Samuel Viana,UNIÃO,MG,https://www.camara.leg.br/internet/deputado/bandep/220631.jpg
+C4478,Câmara,Silvye Alves,UNIÃO,GO,https://www.camara.leg.br/internet/deputado/bandep/220569.jpg
+C4479,Câmara,Simone Marquetto,PP,SP,https://www.camara.leg.br/internet/deputado/bandep/220651.jpg
+C4480,Câmara,Socorro Neri,PP,AC,https://www.camara.leg.br/internet/deputado/bandep/104552.jpg
+C4482,Câmara,Tadeu Veneri,PT,PR,https://www.camara.leg.br/internet/deputado/bandep/220682.jpg
+C4485,Câmara,Thiago de Joaldo,REPUBLICANOS,SE,https://www.camara.leg.br/internet/deputado/bandep/220560.jpg
+C4486,Câmara,Thiago Flores,UNIÃO,RO,https://www.camara.leg.br/internet/deputado/bandep/220597.jpg
+C4487,Câmara,Tião Medeiros,PP,PR,https://www.camara.leg.br/internet/deputado/bandep/220684.jpg
+C4488,Câmara,Waldemar Oliveira,AVANTE,PE,https://www.camara.leg.br/internet/deputado/bandep/91228.jpg
+C4490,Câmara,Yandra Moura,UNIÃO,SE,https://www.camara.leg.br/internet/deputado/bandep/220564.jpg
+C4491,Câmara,Yury do Paredão,MDB,CE,https://www.camara.leg.br/internet/deputado/bandep/220660.jpg
+C4492,Câmara,Zé Haroldo Cathedral,UNIÃO,RR,https://www.camara.leg.br/internet/deputado/bandep/220536.jpg
+C4494,Câmara,Zezinho Barbary,PP,AC,https://www.camara.leg.br/internet/deputado/bandep/220592.jpg
+C4498,Câmara,Gabriel Mota,UNIÃO,RR,https://www.camara.leg.br/internet/deputado/bandep/224117.jpg
+C4499,Câmara,Eduardo Velloso,SOLIDARIEDADE,AC,https://www.camara.leg.br/internet/deputado/bandep/220589.jpg
+C4500,Câmara,Welter,PT,PR,https://www.camara.leg.br/internet/deputado/bandep/224333.jpg
+C4501,Câmara,Luciano Alves,PSD,PR,https://www.camara.leg.br/internet/deputado/bandep/138286.jpg
+C4503,Câmara,Caio Vianna,PSD,RJ,https://www.camara.leg.br/internet/deputado/bandep/143942.jpg
+C4504,Câmara,Enfermeira Ana Paula,PODE,CE,https://www.camara.leg.br/internet/deputado/bandep/225730.jpg
+C4508,Câmara,Gisela Simona,UNIÃO,MT,https://www.camara.leg.br/internet/deputado/bandep/226179.jpg
+C4511,Câmara,Allan Garcês,PP,MA,https://www.camara.leg.br/internet/deputado/bandep/226708.jpg
+C4512,Câmara,Saulo Pedroso,PSD,SP,https://www.camara.leg.br/internet/deputado/bandep/226837.jpg
+C4519,Câmara,Douglas Viegas,UNIÃO,SP,https://www.camara.leg.br/internet/deputado/bandep/227433.jpg
+C4520,Câmara,Nitinho,PSD,SE,https://www.camara.leg.br/internet/deputado/bandep/227660.jpg
+C4540,Câmara,Luiz Fernando Vampiro,MDB,SC,https://www.camara.leg.br/internet/deputado/bandep/229432.jpg
+C4545,Câmara,Ribamar Silva,PODE,SP,https://www.camara.leg.br/internet/deputado/bandep/175765.jpg
+C4546,Câmara,Zé Adriano,PP,AC,https://www.camara.leg.br/internet/deputado/bandep/230768.jpg
+C4549,Câmara,Pastor Claudio Mariano,UNIÃO,PA,https://www.camara.leg.br/internet/deputado/bandep/230762.jpg
+C4550,Câmara,Enfermeira Rejane,PCdoB,RJ,https://www.camara.leg.br/internet/deputado/bandep/230765.jpg
+C4551,Câmara,João Cury,MDB,SP,https://www.camara.leg.br/internet/deputado/bandep/230957.jpg
+C4553,Câmara,Lenir de Assis,PT,PR,https://www.camara.leg.br/internet/deputado/bandep/231911.jpg
+C4559,Câmara,Fatima Pelaes,REPUBLICANOS,AP,https://www.camara.leg.br/internet/deputado/bandep/74065.jpg
+C4563,Câmara,Elmano Férrer,PP,PI,https://www.camara.leg.br/internet/deputado/bandep/234406.jpg
+C9032,Câmara,Rui Falcão,PT,SP,https://www.camara.leg.br/internet/deputado/bandep/73604.jpg
+C9048,Câmara,Osmar Terra,PL,RS,https://www.camara.leg.br/internet/deputado/bandep/73692.jpg
+C9162,Câmara,Robério Monteiro,PSB,CE,https://www.camara.leg.br/internet/deputado/bandep/204489.jpg
+C9191,Câmara,Zé Neto,PT,BA,https://www.camara.leg.br/internet/deputado/bandep/204559.jpg
+S2023,Senado,Paulo Paim,PT,RS,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador825.jpg
+S2029,Senado,Magno Malta,PL,ES,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador631.jpg
+S2038,Senado,Flávio Arns,PSB,PR,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador345.jpg
+S2210,Senado,Esperidião Amin,PP,SC,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador22.jpg
+S2263,Senado,Jader Barbalho,MDB,PA,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador35.jpg
+S2289,Senado,Renan Calheiros,MDB,AL,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador70.jpg
+S2376,Senado,Jayme Campos,UNIÃO,MT,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4531.jpg
+S2885,Senado,Humberto Costa,PT,PE,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5008.jpg
+S2900,Senado,Ciro Nogueira,PP,PI,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador739.jpg
+S2909,Senado,Eduardo Braga,MDB,AM,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4994.jpg
+S2914,Senado,Sérgio Petecão,PSD,AC,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4560.jpg
+S2919,Senado,Randolfe Rodrigues,PT,AP,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5012.jpg
+S2969,Senado,Wilder Morais,PL,GO,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5070.jpg
+S3794,Senado,Omar Aziz,PSD,AM,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5525.jpg
+S3795,Senado,Otto Alencar,PSD,BA,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5523.jpg
+S3799,Senado,Romário,S/Partido,RJ,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5322.jpg
+S3805,Senado,Wellington Fagundes,PL,MT,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador1173.jpg
+S4078,Senado,Marcio Bittar,PL,AC,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador285.jpg
+S4079,Senado,Lucas Barreto,PSD,AP,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5926.jpg
+S4080,Senado,Jaques Wagner,PT,BA,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador581.jpg
+S4081,Senado,Cid Gomes,PSB,CE,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5973.jpg
+S4082,Senado,Leila Barros,PDT,DF,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5979.jpg
+S4083,Senado,Vanderlan Cardoso,PSD,GO,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5899.jpg
+S4084,Senado,Weverton,PDT,MA,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5411.jpg
+S4086,Senado,Soraya Thronicke,PSB,MS,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5988.jpg
+S4087,Senado,Carlos Viana,PSD,MG,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5990.jpg
+S4088,Senado,Veneziano Vital do Rêgo,MDB,PB,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5748.jpg
+S4091,Senado,Zenaide Maia,PSD,RN,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5783.jpg
+S4092,Senado,Confúcio Moura,MDB,RO,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador475.jpg
+S4093,Senado,Mecias de Jesus,REPUBLICANOS,RR,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6027.jpg
+S4094,Senado,Mara Gabrilli,PSD,SP,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5376.jpg
+S4095,Senado,Rogério Carvalho,PT,SE,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5352.jpg
+S4096,Senado,Irajá,PSD,TO,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5385.jpg
+S4136,Senado,Izalci Lucas,PL,DF,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4770.jpg
+S4137,Senado,Plínio Valério,PSDB,AM,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5502.jpg
+S4138,Senado,Eduardo Girão,NOVO,CE,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5976.jpg
+S4139,Senado,Eliziane Gama,PSD,MA,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5718.jpg
+S4140,Senado,Rodrigo Pacheco,,MG,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5732.jpg
+S4141,Senado,Daniella Ribeiro,PP,PB,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5998.jpg
+S4142,Senado,Styvenson Valentim,PODE,RN,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5959.jpg
+S4143,Senado,Chico Rodrigues,PSB,RR,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador470.jpg
+S4144,Senado,Alessandro Vieira,MDB,SE,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5982.jpg
+S4179,Senado,Angelo Coronel,REPUBLICANOS,BA,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5967.jpg
+S4180,Senado,Fabiano Contarato,PT,ES,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5953.jpg
+S4181,Senado,Nelsinho Trad,PSD,MS,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5985.jpg
+S4182,Senado,Zequinha Marinho,PODE,PA,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3806.jpg
+S4183,Senado,Marcelo Castro,MDB,PI,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador742.jpg
+S4184,Senado,Luis Carlos Heinze,PP,RS,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador1186.jpg
+S4186,Senado,Eduardo Gomes,PL,TO,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3777.jpg
+S4210,Senado,Carlos Portinho,PL,RJ,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5936.jpg
+S4221,Senado,Giordano,PODE,SP,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6008.jpg
+S4239,Senado,Dra. Eudócia,PSDB,AL,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5906.jpg
+S4240,Senado,Margareth Buzetti,PP,,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6304.jpg
+S4251,Senado,Ivete da Silveira,MDB,SC,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6010.jpg
+S4252,Senado,Fernando Dueire,PSD,PE,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5917.jpg
+S4265,Senado,Astronauta Marcos Pontes,PL,SP,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6009.jpg
+S4266,Senado,Beto Faro,PT,PA,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4639.jpg
+S4267,Senado,Cleitinho,REPUBLICANOS,MG,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6337.jpg
+S4268,Senado,Damares Alves,REPUBLICANOS,DF,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6335.jpg
+S4269,Senado,Dr. Hiran,PP,RR,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5793.jpg
+S4270,Senado,Efraim Filho,PL,PB,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4642.jpg
+S4271,Senado,Hamilton Mourão,REPUBLICANOS,RS,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6341.jpg
+S4272,Senado,Jaime Bagattoli,PL,RO,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6340.jpg
+S4273,Senado,Jorge Seif,PL,SC,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6342.jpg
+S4274,Senado,Laércio Oliveira,PP,SE,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4811.jpg
+S4275,Senado,Professora Dorinha Seabra,UNIÃO,TO,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5386.jpg
+S4276,Senado,Rogerio Marinho,PL,RN,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4694.jpg
+S4277,Senado,Sergio Moro,PL,PR,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6331.jpg
+S4278,Senado,Teresa Leitão,PT,PE,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6338.jpg
+S4279,Senado,Tereza Cristina,PP,MS,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5736.jpg
+S4281,Senado,Augusta Brito,PT,CE,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6350.jpg
+S4283,Senado,Ana Paula Lobato,PSB,MA,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6358.jpg
+S4285,Senado,Fernando Farias,MDB,AL,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6345.jpg
+S4394,Senado,Alan Rick,REPUBLICANOS,AC,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5672.jpg
+S4496,Senado,Jussara Lima,PSD,PI,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6369.jpg
+S4555,Senado,Pedro Chaves,MDB,,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador453.jpg
+S9204,Senado,Marcos do Val,AVANTE,ES,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5942.jpg
+S9206,Senado,Jorge Kajuru,PSB,GO,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5895.jpg
+S9219,Senado,Flávio Bolsonaro,PL,RJ,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5894.jpg
+S9224,Senado,Marcos Rogério,PL,RO,https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5422.jpg
