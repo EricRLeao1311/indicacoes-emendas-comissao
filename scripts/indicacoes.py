@@ -129,8 +129,8 @@ emdf[["codigo", "casa", "comissao", "acao", "acao_nome", "indicado", "empenhado"
 ind["comissao"] = ind["com"].map(lambda c: COMISSAO[c][1])
 ind["mod_nome"] = ind["mod"].map(MOD).fillna("Outra")
 ind["gnd_nome"] = ind["gnd"].map({"3": "Custeio", "4": "Investimento"}).fillna("Outro")
-out = ind[["id", "casa", "pid", "comissao", "acao", "uf", "municipio", "favorecido", "cnpj", "mod_nome", "gnd_nome", "valor", "cancelada", "emp", "pago", "achou"]].copy()
-out[["emp", "pago"]] = out[["emp", "pago"]].round(0).astype("int64")
+out = ind[["id", "casa", "pid", "comissao", "acao", "uf", "municipio", "favorecido", "cnpj", "mod_nome", "gnd_nome", "valor", "cancelada", "emp", "achou"]].copy()
+out[["emp"]] = out[["emp"]].round(0).astype("int64")
 out["valor"] = out["valor"].round(2)
 out.to_csv(f"{OUT}/indicacoes.csv", index=False)
 parl.to_csv(f"{OUT}/parlamentares.csv", index=False)
@@ -151,3 +151,8 @@ for f in g["features"]:
 json.dump(g, open(f"{OUT}/br_uf.json", "w", encoding="utf8"), separators=(",", ":"))
 for f in sorted(os.listdir(OUT)):
     print(f, os.path.getsize(os.path.join(OUT, f)))
+
+# logos dos partidos (Wikipédia; Câmara quando não há) — usados também como imagem das lideranças
+logos = json.load(open(f"{api}/logos.json", encoding="utf8"))
+pd.DataFrame([{"partido": k, "logo": v} for k, v in logos.items()]).to_csv(f"{OUT}/partidos.csv", index=False)
+print("partidos.csv", len(logos))

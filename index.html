@@ -84,6 +84,14 @@
   .bar.person .tr { grid-column: 2 / -1; }
   .av { width: 36px; height: 36px; border-radius: 50%; object-fit: cover; background: var(--ice); grid-row: span 2; display: grid; place-items: center; font-weight: 900; color: var(--navy-2); font-size: 13px; overflow: hidden; }
   .av img { width: 100%; height: 100%; object-fit: cover; }
+  .av.logo { background: #fff; border: 1px solid var(--line); }
+  .av.logo img { object-fit: contain; padding: 3px; }
+  .tag img { height: 14px; width: auto; vertical-align: -3px; margin-right: 4px; }
+  .quem-tools { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 12px; }
+  .quem-tools .tabs { margin-bottom: 0; }
+  .quem-tools input { flex: 1; min-width: 180px; border: 2px solid var(--line); border-radius: 999px; padding: 8px 16px; font-weight: 700; color: var(--navy); }
+  .quem-tools input:focus { outline: none; border-color: var(--blue); }
+  .mini-bars .bar { padding: 2px 4px; }
   .tag { display: inline-block; font-size: 11px; font-weight: 800; color: var(--navy-2); background: var(--ice); border-radius: 999px; padding: 1px 8px; margin-left: 6px; vertical-align: 1px; }
 
   .tabs { display: inline-flex; background: var(--ice); border-radius: 999px; padding: 4px; margin-bottom: 12px; }
@@ -92,7 +100,7 @@
 
   .profile { background: linear-gradient(160deg, var(--ice-2), var(--ice)); border-radius: 18px; padding: 18px; display: flex; flex-direction: column; gap: 12px; min-height: 100%; }
   .profile-top { display: flex; gap: 14px; align-items: center; }
-  .profile .av { width: 72px; height: 72px; font-size: 22px; border: 3px solid #fff; box-shadow: 0 3px 10px rgba(0, 0, 0, .1); }
+  .profile-top .av { width: 72px; height: 72px; font-size: 22px; border: 3px solid #fff; box-shadow: 0 3px 10px rgba(0, 0, 0, .1); }
   .profile h3 { margin: 0; font-size: 21px; font-weight: 900; color: var(--navy); }
   .profile .meta { color: var(--muted); font-weight: 700; font-size: 13px; }
   .kv { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
@@ -148,8 +156,7 @@
   .item .what { color: var(--muted); font-size: 13px; font-weight: 600; grid-column: 1; }
   .item .val { font-weight: 900; color: var(--navy-2); text-align: right; grid-row: 1; grid-column: 2; font-variant-numeric: tabular-nums; }
   .st { grid-column: 2; justify-self: end; font-size: 11px; font-weight: 800; border-radius: 999px; padding: 1px 8px; }
-  .st.pago { background: #dcf3ea; color: #13734d; }
-  .st.emp { background: #fdf1d6; color: #8a5d00; }
+  .st.emp { background: #dcf3ea; color: #13734d; }
   .st.nao { background: #eef1f5; color: var(--muted); }
 
   .tip { position: absolute; pointer-events: none; background: #fff; border-radius: 12px; padding: 8px 12px; box-shadow: 0 6px 20px rgba(0, 0, 0, .18); font-size: 13px; font-weight: 700; white-space: nowrap; z-index: 5; }
@@ -184,7 +191,7 @@
         <div>
           <div class="label">Valor indicado</div>
           <div class="big" id="s-total">—</div>
-          <div class="label" style="margin-top:6px">empenhado: <span id="s-emp">—</span> · pago: <span id="s-pago">—</span></div>
+          <div class="label" style="margin-top:6px">empenhado: <span id="s-emp">—</span></div>
         </div>
         <div class="mini-stats">
           <div><b id="s-ind">—</b><span>indicações</span></div>
@@ -212,12 +219,16 @@
   </section>
 
   <section class="card" id="quem">
-    <div class="sec-head"><span class="num">2</span><h2>Quem indica</h2><p>Clique num nome para ver o perfil.</p></div>
+    <div class="sec-head"><span class="num">2</span><h2>Quem indica</h2><p>Clique num parlamentar ou partido para ver o perfil.</p></div>
     <div class="two">
       <div>
-        <div class="tabs" role="group" aria-label="Agrupar por">
-          <button type="button" data-quem="parl" aria-pressed="true">Parlamentares</button>
-          <button type="button" data-quem="partido" aria-pressed="false">Partidos</button>
+        <div class="quem-tools">
+          <div class="tabs" role="group" aria-label="Agrupar por">
+            <button type="button" data-quem="parl" aria-pressed="true">Parlamentares</button>
+            <button type="button" data-quem="partido" aria-pressed="false">Partidos</button>
+          </div>
+          <input id="q-parl" list="lista-parl" placeholder="Buscar parlamentar…" autocomplete="off" aria-label="Buscar parlamentar">
+          <datalist id="lista-parl"></datalist>
         </div>
         <div class="bars" id="top-quem"></div>
       </div>
@@ -243,18 +254,18 @@
   </section>
 
   <section class="card" id="papel">
-    <div class="sec-head"><span class="num">4</span><h2>Saiu do papel?</h2><p>Quanto do indicado já virou empenho e pagamento para o mesmo favorecido.</p></div>
+    <div class="sec-head"><span class="num">4</span><h2>Saiu do papel?</h2><p>Quanto do indicado já virou empenho para o mesmo favorecido.</p></div>
     <div class="funnel" id="funil"></div>
     <div class="tablewrap">
       <table class="exec-table">
-        <thead><tr><th>Comissão</th><th>Ação</th><th class="r">Indicado</th><th class="r">Empenhado</th><th class="r">Pago</th></tr></thead>
+        <thead><tr><th>Comissão</th><th>Ação</th><th class="r">Indicado</th><th class="r">Empenhado</th></tr></thead>
         <tbody id="exec"></tbody>
       </table>
     </div>
   </section>
 
   <section class="card" id="municipio">
-    <div class="sec-head"><span class="num">5</span><h2>Busque um município</h2><p>Veja quem indicou e se o recurso já chegou.</p></div>
+    <div class="sec-head"><span class="num">5</span><h2>Busque um município</h2><p>Veja quem indicou e se já foi empenhado.</p></div>
     <form class="search" id="busca">
       <input id="q-mun" list="lista-mun" placeholder="Digite o nome do município…" autocomplete="off" aria-label="Município">
       <datalist id="lista-mun"></datalist>
@@ -288,20 +299,24 @@
   const tCase = (s) => s.toLowerCase().split(' ').map((w, i) => (i && PEQ.has(w)) ? w : w.replace(/(^|-)(\S)/g, (x, a, c) => a + c.toUpperCase())).join(' ');
   const initials = (n) => n.split(' ').filter((w) => w.length > 2).slice(0, 2).map((w) => w[0]).join('').toUpperCase();
   const avatar = (p, cls = 'av') => {
-    const d = el('div', cls);
-    if (p && p.foto && /^https:\/\//.test(p.foto)) {
-      const img = new Image(); img.alt = ''; img.loading = 'lazy'; img.referrerPolicy = 'no-referrer'; img.src = p.foto;
+    const src = p && (p.foto || p.logo);
+    const d = el('div', cls + (p && !p.foto && p.logo ? ' logo' : ''));
+    if (src && /^https:\/\//.test(src)) {
+      const img = new Image(); img.alt = ''; img.loading = 'lazy'; img.referrerPolicy = 'no-referrer'; img.src = src;
       img.onerror = () => { d.replaceChildren(); d.textContent = initials(p.nome); };
       d.append(img);
     } else d.textContent = p ? initials(p.nome) : '?';
     return d;
   };
 
-  const [rowsAll, parlRows, emRows, geo] = await Promise.all([
-    d3.csv('data/indicacoes.csv', (r) => ({ ...r, valor: +r.valor, emp: +r.emp, pago: +r.pago, cancelada: r.cancelada === '1' })),
-    d3.csv('data/parlamentares.csv'), d3.csv('data/emendas.csv'), d3.json('data/br_uf.json')
+  const [rowsAll, parlRows, emRows, geo, partRows] = await Promise.all([
+    d3.csv('data/indicacoes.csv', (r) => ({ ...r, valor: +r.valor, emp: +r.emp, cancelada: r.cancelada === '1' })),
+    d3.csv('data/parlamentares.csv'), d3.csv('data/emendas.csv'), d3.json('data/br_uf.json'), d3.csv('data/partidos.csv')
   ]);
+  const LOGO = new Map(partRows.map((r) => [r.partido, r.logo]));
+  parlRows.forEach((p) => { p.logo = LOGO.get(p.partido) || ''; });
   const P = new Map(parlRows.map((p) => [p.pid, p]));
+  const partyObj = (sig) => ({ nome: sig, logo: LOGO.get(sig) || '' });
   const rows = rowsAll.filter((r) => !r.cancelada);
   rows.forEach((r) => { const p = P.get(r.pid); r.partido = p ? p.partido : ''; r.uf_parl = p ? p.uf_parl : ''; });
   $('#n-canc').textContent = fInt(rowsAll.length - rows.length) + ' indicações';
@@ -317,19 +332,25 @@
   const comissoes = [...d3.rollup(rows, (v) => ({ casa: v[0].casa, valor: sum(v) }), (r) => r.comissao)].sort((a, b) => b[1].valor - a[1].valor);
   comissoes.forEach(([c, o]) => $('#f-com').append(new Option(c + ' (' + o.casa + ')', c)));
   [...new Set(rows.map((r) => r.partido).filter(Boolean))].sort().forEach((p) => $('#f-partido').append(new Option(p, p)));
+  const parlLabel = (p) => p.nome + ' (' + [p.partido, p.uf_parl].filter(Boolean).join('-') + ')';
+  const PL = new Map();
+  [...new Set(rows.map((r) => r.pid))].map((pid) => P.get(pid)).sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR')).forEach((p) => { PL.set(parlLabel(p), p.pid); $('#lista-parl').append(new Option(parlLabel(p))); });
+  const pickParl = (e) => { const pid = PL.get(e.target.value); if (pid) { set({ pid, quem: 'parl' }); e.target.value = ''; e.target.blur(); } };
+  $('#q-parl').addEventListener('change', pickParl);
+  $('#q-parl').addEventListener('input', pickParl);
   [...new Set(rows.map((r) => r.municipio + ' – ' + r.uf))].sort((a, b) => a.localeCompare(b, 'pt-BR')).forEach((m) => $('#lista-mun').append(new Option(m)));
 
   document.querySelectorAll('[data-casa]').forEach((b) => b.addEventListener('click', () => set({ casa: b.dataset.casa, com: '', pid: '' })));
   $('#f-uf').addEventListener('change', (e) => set({ uf: e.target.value }));
   $('#f-com').addEventListener('change', (e) => set({ com: e.target.value }));
-  $('#f-partido').addEventListener('change', (e) => set({ partido: e.target.value, pid: '' }));
+  $('#f-partido').addEventListener('change', (e) => set({ partido: e.target.value, pid: '', quem: e.target.value ? 'partido' : S.quem }));
   document.querySelectorAll('[data-quem]').forEach((b) => b.addEventListener('click', () => set({ quem: b.dataset.quem })));
 
   // ---------- topo ----------
   function drawSummary(f) {
     const tot = sum(f), emp = sum(f, 'emp');
     $('#s-total').textContent = money(tot);
-    $('#s-emp').textContent = money(emp); $('#s-pago').textContent = money(sum(f, 'pago'));
+    $('#s-emp').textContent = money(emp);
     $('#s-ind').textContent = fInt(f.length);
     $('#s-parl').textContent = fInt(new Set(f.map((r) => r.pid)).size);
     $('#s-mun').textContent = fInt(new Set(f.map((r) => r.municipio + r.uf)).size);
@@ -387,7 +408,12 @@
     items.forEach((d) => {
       const b = el('button', 'bar' + (d.parl ? ' person' : '')); b.type = 'button';
       if (d.parl) b.append(avatar(d.parl));
-      const nm = el('span', 'nm', d.nome); if (d.tag) nm.append(el('span', 'tag', d.tag));
+      const nm = el('span', 'nm', d.nome);
+      if (d.tag) {
+        const tg = el('span', 'tag');
+        if (d.tagLogo && /^https:\/\//.test(d.tagLogo)) { const lg = new Image(); lg.alt = ''; lg.loading = 'lazy'; lg.referrerPolicy = 'no-referrer'; lg.src = d.tagLogo; lg.onerror = () => lg.remove(); tg.append(lg); }
+        tg.append(d.tag); nm.append(tg);
+      }
       b.append(nm, el('span', 'vl', money(d.valor)));
       const tr = el('span', 'tr'), i = el('i'); i.style.width = Math.max(1.5, 100 * d.valor / max) + '%'; tr.append(i); b.append(tr);
       b.setAttribute('aria-pressed', String(!!d.on));
@@ -404,40 +430,55 @@
   // ---------- 2. quem ----------
   function drawQuem() {
     document.querySelectorAll('[data-quem]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.quem === S.quem)));
-    const f = filtered({ pid: true });
     if (S.quem === 'partido') {
-      const it = d3.rollups(f, (v) => sum(v), (r) => r.partido || 'Sem partido').sort((a, b) => b[1] - a[1]).slice(0, 15)
-        .map(([p, v]) => ({ nome: p, valor: v, on: p === S.partido }));
-      barList($('#top-quem'), it, { onClick: (d) => set({ partido: S.partido === d.nome ? '' : d.nome, pid: '', quem: 'parl' }) });
+      const f = filtered({ pid: true, partido: true });
+      const it = d3.rollups(f, (v) => sum(v), (r) => r.partido || 'Sem partido').sort((a, b) => b[1] - a[1]).slice(0, 16)
+        .map(([p, v]) => ({ nome: p, valor: v, parl: partyObj(p), on: p === S.partido }));
+      barList($('#top-quem'), it, { onClick: (d) => set({ partido: S.partido === d.nome ? '' : d.nome, pid: '' }) });
     } else {
+      const f = filtered({ pid: true });
       const it = d3.rollups(f, (v) => sum(v), (r) => r.pid).sort((a, b) => b[1] - a[1]).slice(0, 12)
-        .map(([pid, v]) => { const p = P.get(pid); return { nome: p.nome, tag: [p.partido, p.uf_parl].filter(Boolean).join('-'), valor: v, parl: p, pid, on: pid === S.pid }; });
+        .map(([pid, v]) => { const p = P.get(pid); return { nome: p.nome, tag: [p.partido, p.uf_parl].filter(Boolean).join('-'), tagLogo: p.foto ? p.logo : '', valor: v, parl: p, pid, on: pid === S.pid }; });
       barList($('#top-quem'), it, { onClick: (d) => set({ pid: S.pid === d.pid ? '' : d.pid }) });
     }
     drawPerfil();
   }
+  const kvBox = (pairs) => { const kv = el('div', 'kv'); pairs.forEach(([v, l]) => { const d = el('div'); d.append(el('b', null, v), el('span', null, l)); kv.append(d); }); return kv; };
+  const foraDoEstado = (f) => { const c = f.filter((r) => r.uf_parl); const t = sum(c); return t ? sum(c.filter((r) => r.uf !== r.uf_parl)) / t : NaN; };
+  const subTitle = (card, txt) => { const s = el('p', 'sub', txt); s.style.margin = '4px 0 0'; card.append(s); const bl = el('div', 'bars mini-bars'); card.append(bl); return bl; };
   function drawPerfil() {
     const box = $('#perfil'); box.replaceChildren();
     const card = el('div', 'profile');
-    if (!S.pid) {
-      card.classList.add('empty-profile');
-      const d = el('div'); d.append(el('div', 'ico', '●'), el('div', null, 'Escolha um parlamentar na lista'));
-      card.append(d); box.append(card); return;
+    if (S.pid) {
+      const p = P.get(S.pid), f = filtered().filter((r) => r.pid === S.pid), tot = sum(f);
+      const top = el('div', 'profile-top'); top.append(avatar(p));
+      const cargo = p.nome.startsWith('Liderança') ? 'Liderança' : (p.casa === 'Câmara' ? 'Deputado(a)' : 'Senador(a)');
+      const t = el('div'); t.append(el('h3', null, p.nome), el('div', 'meta', [cargo, p.partido, p.uf_parl].filter(Boolean).join(' · ')));
+      top.append(t); card.append(top);
+      const fora = p.uf_parl ? foraDoEstado(f) : NaN;
+      card.append(kvBox([[money(tot), 'indicado'], [fInt(f.length), 'indicações'], [fInt(new Set(f.map((r) => r.municipio + r.uf)).size), 'municípios'], [isFinite(fora) ? fPct(fora) : '—', 'fora do seu estado']]));
+      barList(subTitle(card, 'Para onde foi'), d3.rollups(f, (v) => sum(v), (r) => r.municipio + '|' + r.uf).sort((a, b) => b[1] - a[1]).slice(0, 5)
+        .map(([k, v]) => ({ nome: tCase(k.split('|')[0]), tag: k.split('|')[1], valor: v })));
+      const x = el('button', 'btn ghost', 'Fechar perfil'); x.type = 'button'; x.onclick = () => set({ pid: '' }); x.style.alignSelf = 'flex-start';
+      card.append(x); box.append(card); return;
     }
-    const p = P.get(S.pid), f = filtered().filter((r) => r.pid === S.pid), tot = sum(f);
-    const top = el('div', 'profile-top'); top.append(avatar(p));
-    const t = el('div'); t.append(el('h3', null, p.nome), el('div', 'meta', [p.casa === 'Câmara' ? 'Deputado(a)' : 'Senador(a)', p.partido, p.uf_parl].filter(Boolean).join(' · ')));
-    top.append(t); card.append(top);
-    const fora = p.uf_parl ? sum(f.filter((r) => r.uf !== p.uf_parl)) : NaN;
-    const kv = el('div', 'kv');
-    [[money(tot), 'indicado'], [fInt(f.length), 'indicações'], [fInt(new Set(f.map((r) => r.municipio + r.uf)).size), 'municípios'], [isFinite(fora) ? fPct(tot ? fora / tot : 0) : '—', 'fora do seu estado']]
-      .forEach(([v, l]) => { const d = el('div'); d.append(el('b', null, v), el('span', null, l)); kv.append(d); });
-    card.append(kv);
-    const sub = el('p', 'sub', 'Para onde foi'); sub.style.margin = '4px 0 0'; card.append(sub);
-    const bl = el('div', 'bars'); card.append(bl);
-    barList(bl, d3.rollups(f, (v) => sum(v), (r) => r.municipio + '|' + r.uf).sort((a, b) => b[1] - a[1]).slice(0, 5).map(([k, v]) => ({ nome: tCase(k.split('|')[0]), tag: k.split('|')[1], valor: v })));
-    const x = el('button', 'btn ghost', 'Fechar perfil'); x.type = 'button'; x.onclick = () => set({ pid: '' }); x.style.alignSelf = 'flex-start';
-    card.append(x); box.append(card);
+    if (S.partido) {
+      const f = filtered(), tot = sum(f), all = sum(filtered({ partido: true }));
+      const top = el('div', 'profile-top'); top.append(avatar(partyObj(S.partido)));
+      const t = el('div'); t.append(el('h3', null, S.partido), el('div', 'meta', fPct(all ? tot / all : 0) + ' de todo o valor indicado nos filtros'));
+      top.append(t); card.append(top);
+      const fora = foraDoEstado(f);
+      card.append(kvBox([[money(tot), 'indicado'], [fInt(new Set(f.map((r) => r.pid)).size), 'parlamentares'], [fInt(new Set(f.map((r) => r.municipio + r.uf)).size), 'municípios'], [isFinite(fora) ? fPct(fora) : '—', 'fora do estado do autor']]));
+      barList(subTitle(card, 'Quem mais indicou'), d3.rollups(f, (v) => sum(v), (r) => r.pid).sort((a, b) => b[1] - a[1]).slice(0, 5)
+        .map(([pid, v]) => { const p = P.get(pid); return { nome: p.nome, tag: p.uf_parl, valor: v, parl: p, pid }; }), { onClick: (d) => set({ pid: d.pid, quem: 'parl' }) });
+      barList(subTitle(card, 'Estados que mais receberam'), d3.rollups(f, (v) => sum(v), (r) => r.uf).sort((a, b) => b[1] - a[1]).slice(0, 4)
+        .map(([u, v]) => ({ nome: UFN[u] || u, valor: v, uf: u })), { onClick: (d) => set({ uf: d.uf }) });
+      const x = el('button', 'btn ghost', 'Limpar partido'); x.type = 'button'; x.onclick = () => set({ partido: '' }); x.style.alignSelf = 'flex-start';
+      card.append(x); box.append(card); return;
+    }
+    card.classList.add('empty-profile');
+    const d = el('div'); d.append(el('div', 'ico', '●'), el('div', null, 'Escolha um parlamentar ou partido'));
+    card.append(d); box.append(card);
   }
 
   // ---------- 3. para quê ----------
@@ -468,9 +509,9 @@
 
   // ---------- 4. saiu do papel ----------
   function drawPapel(f) {
-    const ind = sum(f), emp = sum(f, 'emp'), pago = sum(f, 'pago');
+    const ind = sum(f), emp = sum(f, 'emp');
     const box = $('#funil'); box.replaceChildren();
-    [['Indicado', '', ind, '#0b3c6b'], ['Empenhado', 'reservado no orçamento', emp, '#1f7fd0'], ['Pago', 'dinheiro na conta', pago, '#1f9d6b']].forEach(([lb, sm, v, c]) => {
+    [['Indicado', '', ind, '#0b3c6b'], ['Empenhado', 'reservado no orçamento', emp, '#1f7fd0']].forEach(([lb, sm, v, c]) => {
       const st = el('div', 'step'); const l = el('div', 'lb', lb); if (sm) l.append(el('small', null, sm));
       const tr = el('div', 'track'), i = el('i'), share = ind ? Math.min(1, v / ind) : 0;
       i.style.width = (100 * share) + '%'; i.style.background = c;
@@ -479,11 +520,11 @@
       tr.append(i, b); st.append(l, tr); box.append(st);
     });
     const tb = $('#exec'); tb.replaceChildren();
-    d3.rollups(f, (v) => ({ casa: v[0].casa, ind: sum(v), emp: sum(v, 'emp'), pago: sum(v, 'pago') }), (r) => r.comissao, (r) => r.acao)
+    d3.rollups(f, (v) => ({ casa: v[0].casa, ind: sum(v), emp: sum(v, 'emp') }), (r) => r.comissao, (r) => r.acao)
       .flatMap(([c, a]) => a.map(([ac, o]) => ({ c, ac, ...o }))).sort((a, b) => b.ind - a.ind).forEach((o) => {
         const tr = el('tr'); const em = emRows.find((e) => e.acao === o.ac && e.comissao === o.c);
-        const m = el('td', 'r'); const mt = el('span', 'meter'), mi = el('i'); mi.style.width = (100 * Math.min(1, o.pago / (o.ind || 1))) + '%'; mt.append(mi); m.append(mt, document.createTextNode(money(o.pago)));
-        tr.append(el('td', null, o.c), el('td', null, em ? em.acao_nome : o.ac), el('td', 'r', money(o.ind)), el('td', 'r', money(o.emp)), m);
+        const m = el('td', 'r'); const mt = el('span', 'meter'), mi = el('i'); mi.style.width = (100 * Math.min(1, o.emp / (o.ind || 1))) + '%'; mt.append(mi); m.append(mt, document.createTextNode(money(o.emp)));
+        tr.append(el('td', null, o.c), el('td', null, em ? em.acao_nome : o.ac), el('td', 'r', money(o.ind)), m);
         tb.append(tr);
       });
   }
@@ -498,7 +539,7 @@
     const left = el('div', 'profile');
     const h = el('h3', null, tCase(m) + ' – ' + u); left.append(h);
     const kv = el('div', 'kv');
-    [[money(tot), 'indicado'], [fInt(f.length), 'indicações'], [fPct(tot ? sum(f, 'emp') / tot : 0), 'empenhado'], [fPct(tot ? sum(f, 'pago') / tot : 0), 'pago']]
+    [[money(tot), 'indicado'], [fInt(f.length), 'indicações'], [money(sum(f, 'emp')), 'empenhado'], [fPct(tot ? sum(f, 'emp') / tot : 0), 'do indicado já empenhado']]
       .forEach(([v, l]) => { const d = el('div'); d.append(el('b', null, v), el('span', null, l)); kv.append(d); });
     left.append(kv);
     const list = el('div', 'list');
@@ -506,7 +547,7 @@
       const p = P.get(r.pid), it = el('div', 'item');
       it.append(el('div', 'who', p ? p.nome + (p.partido ? ' (' + p.partido + ')' : '') : r.pid), el('div', 'val', fBRL(r.valor)));
       it.append(el('div', 'what', r.comissao + ' · ' + r.favorecido));
-      const st = r.pago > 0 ? ['pago', 'pago'] : r.emp > 0 ? ['emp', 'empenhado'] : ['nao', 'ainda não'];
+      const st = r.emp > 0 ? ['emp', 'empenhado'] : ['nao', 'ainda não'];
       it.append(el('span', 'st ' + st[0], st[1]));
       list.append(it);
     });
